@@ -2,31 +2,31 @@
   "etfs": {
     "IGV": {
       "equity_count": 105,
-      "last_fetch_utc": "2026-11-26T22:57:59Z",
+      "last_fetch_utc": "2026-12-01T04:39:19Z",
       "last_message": "stored",
       "last_status": "ok",
-      "latest_as_of": "2026-11-25",
-      "row_count": 111,
+      "latest_as_of": "2026-11-27",
+      "row_count": 110,
       "source": "blackrock-fund-document-csv"
     },
     "QQQ": {
       "equity_count": 101,
-      "last_fetch_utc": "2026-11-26T22:57:59Z",
-      "last_message": "stored",
-      "last_status": "ok",
+      "last_fetch_utc": "2026-12-01T04:39:19Z",
+      "last_message": "snapshot as of 2026-11-27 rejected: weights sum to 0.0000%, expected between 98% and 102%",
+      "last_status": "error",
       "latest_as_of": "2026-11-25",
       "row_count": 106,
       "source": "invesco-dng-api"
     },
     "SOXX": {
       "equity_count": 30,
-      "last_fetch_utc": "2026-11-26T22:57:57Z",
+      "last_fetch_utc": "2026-12-01T04:39:17Z",
       "last_message": "stored",
       "last_status": "ok",
-      "latest_as_of": "2026-11-25",
-      "row_count": 35,
+      "latest_as_of": "2026-11-27",
+      "row_count": 33,
       "source": "blackrock-fund-document-csv"
     }
   },
-  "updated_utc": "2026-11-26T22:57:59Z"
+  "updated_utc": "2026-12-01T04:39:19Z"
 }
