@@ -2,10 +2,10 @@
  "errors": {},
  "etfs": {
   "IGV": {
-   "as_of": "2026-11-27",
+   "as_of": "2026-12-01",
    "caps": {
     "binding_constraints": [
-     "IGV 8.5% single-company cap: MSFT, PANW, PLTR"
+     "IGV 8.5% single-company cap: CRWD, MSFT, PANW, PLTR"
     ],
     "breaches": [
      {
@@ -14,10 +14,9 @@
       "rule": "igv_single_cap_8_5",
       "tickers": [
        "PANW",
-       "PLTR",
-       "MSFT"
+       "PLTR"
       ],
-      "value": 0.09665624695422413
+      "value": 0.10223802832942468
      }
     ],
     "event_type": "semiannual_reconstitution",
@@ -25,434 +24,434 @@
     "forced_buyers": [
      [
       "CRWD",
-      0.002159909348018116
+      0.0025047050366790863
      ],
      [
       "ORCL",
-      0.0018228981228168434
+      0.0020510679405535415
+     ],
+     [
+      "MSFT",
+      0.0016679857988197155
      ],
      [
       "APP",
-      0.0011124050305156147
+      0.0013155778611427457
      ],
      [
       "CRM",
-      0.0010400760952374855
-     ],
-     [
-      "ADBE",
-      0.0009598114832641627
-     ],
-     [
-      "NOW",
-      0.0009068239610836928
+      0.0011262461895463205
      ],
      [
       "FTNT",
-      0.0008840618218102642
+      0.0010177162653353805
+     ],
+     [
+      "ADBE",
+      0.001006658199066722
+     ],
+     [
+      "NOW",
+      0.0009767874806885304
      ],
      [
       "CDNS",
-      0.0008607288582279035
+      0.0009755612112140807
      ],
      [
       "SNPS",
-      0.000827179738306278
+      0.0009472608186381869
      ],
      [
       "INTU",
-      0.0007649733585830681
+      0.0008496969142268648
      ],
      [
       "DDOG",
-      0.0005708691104003849
+      0.0007026493268180167
      ],
      [
       "ADSK",
-      0.0005465388194183934
+      0.0005929985580429772
      ],
      [
       "ROP",
-      0.0004927073115520118
+      0.0005418622828934835
      ],
      [
       "TTWO",
-      0.0004161366299664515
+      0.0004802996364726402
      ],
      [
       "WDAY",
-      0.0003760745166743358
+      0.00039511255592159823
      ],
      [
       "MSTR",
-      0.0003060294791346254
+      0.00035332063528012783
      ],
      [
       "ZS",
-      0.00025888369795793245
+      0.00030764370932606123
      ],
      [
       "ZM",
-      0.0002434144543168263
+      0.00027185322322620734
      ],
      [
       "TEAM",
-      0.00023959423462405205
+      0.0002647183041265735
      ],
      [
       "PTC",
-      0.00021967031152544773
-     ],
-     [
-      "RBRK",
-      0.00018686737096661535
+      0.00024181341073851916
      ],
      [
       "U",
-      0.00018667824261192362
+      0.0002195697336472664
      ],
      [
       "GEN",
-      0.00016881480577646008
+      0.00018617553820952405
+     ],
+     [
+      "RBRK",
+      0.00018422589622647638
      ],
      [
       "TYL",
-      0.0001654354120634591
-     ],
-     [
-      "DOCU",
-      0.00015848709906642316
-     ],
-     [
-      "FICO",
-      0.00015744667161567312
+      0.00017758512288984073
      ],
      [
       "IOT",
-      0.00015380984254567426
+      0.0001713032779202886
+     ],
+     [
+      "FICO",
+      0.00017057727719960343
+     ],
+     [
+      "DOCU",
+      0.00016865504543525298
      ],
      [
       "MANH",
-      0.00015189454683086235
+      0.00016771302390021156
      ],
      [
       "DT",
-      0.00014102678170237366
+      0.0001562536330105167
      ],
      [
       "TRMB",
-      0.00013376271191774085
-     ],
-     [
-      "NTNX",
-      0.00012926865742964987
+      0.00014695278186902232
      ],
      [
       "GWRE",
-      0.00012904260137437586
+      0.00014428962550661235
      ],
      [
-      "HUBS",
-      0.0001063897629256798
+      "NTNX",
+      0.00014421785349356866
      ],
      [
       "CRCL",
-      0.00010230488944572161
+      0.00011342244172053966
+     ],
+     [
+      "HUBS",
+      0.00011323506260641587
      ],
      [
       "PCOR",
-      9.554057073164757e-05
+      0.00011134017653571674
      ],
      [
       "S",
-      8.758303508806659e-05
+      9.925271024852642e-05
      ],
      [
       "BMNR",
-      8.610635964032345e-05
-     ],
-     [
-      "DSGX",
-      8.123354124849264e-05
-     ],
-     [
-      "ESTC",
-      7.928951074230584e-05
+      9.728235593816151e-05
      ],
      [
       "ZETA",
-      7.81224225872919e-05
+      9.45504649210423e-05
      ],
      [
-      "QLYS",
-      7.34155428376332e-05
+      "DSGX",
+      9.015382785027611e-05
      ],
      [
-      "BSY",
-      7.128178073446999e-05
-     ],
-     [
-      "GTLB",
-      7.077391520429353e-05
-     ],
-     [
-      "CVLT",
-      7.022817540111581e-05
-     ],
-     [
-      "IDCC",
-      6.908330303680415e-05
-     ],
-     [
-      "BOX",
-      6.664754340070201e-05
-     ],
-     [
-      "RIOT",
-      6.261874621650045e-05
+      "ESTC",
+      8.641262027540191e-05
      ],
      [
       "HUT",
-      6.05128101756878e-05
+      8.263883792472733e-05
+     ],
+     [
+      "GTLB",
+      8.152949626682917e-05
+     ],
+     [
+      "QLYS",
+      8.144449550205905e-05
+     ],
+     [
+      "RIOT",
+      7.787437656812165e-05
+     ],
+     [
+      "CVLT",
+      7.680730365673336e-05
+     ],
+     [
+      "BSY",
+      7.668600784558211e-05
+     ],
+     [
+      "IDCC",
+      7.626106756267745e-05
      ],
      [
       "SNAP",
-      5.982689182194205e-05
+      7.556266880061812e-05
      ],
      [
-      "OTEX",
-      5.9638062081815695e-05
+      "BOX",
+      7.180496651189913e-05
      ],
      [
       "AUR",
-      5.9318703694238775e-05
-     ],
-     [
-      "VRNS",
-      5.85873624014497e-05
-     ],
-     [
-      "TENB",
-      5.53047217579229e-05
-     ],
-     [
-      "YOU",
-      5.483145772039802e-05
+      6.806613915589675e-05
      ],
      [
       "BB",
-      5.463460868634397e-05
+      6.688640979456888e-05
      ],
      [
-      "DBX",
-      5.434936133638093e-05
+      "TENB",
+      6.514229186889691e-05
      ],
      [
-      "ACIW",
-      5.424320202417326e-05
+      "VRNS",
+      6.473057360860185e-05
      ],
      [
-      "RNG",
-      5.410949792122605e-05
-     ],
-     [
-      "PATH",
-      5.3678931216091796e-05
-     ],
-     [
-      "APPF",
-      5.341953250663305e-05
-     ],
-     [
-      "BILL",
-      5.1219040008062535e-05
+      "YOU",
+      6.360283568957468e-05
      ],
      [
       "WULF",
-      4.863405379076707e-05
+      6.353784439190125e-05
+     ],
+     [
+      "OTEX",
+      6.353495151009388e-05
+     ],
+     [
+      "DBX",
+      5.9541076750761973e-05
+     ],
+     [
+      "RNG",
+      5.8904463274569345e-05
+     ],
+     [
+      "PATH",
+      5.745759981960036e-05
+     ],
+     [
+      "BILL",
+      5.686759930653121e-05
+     ],
+     [
+      "APPF",
+      5.617965990564939e-05
+     ],
+     [
+      "ACIW",
+      5.522089236548373e-05
      ],
      [
       "TTAN",
-      4.8045266615407084e-05
-     ],
-     [
-      "QTWO",
-      4.529777259630781e-05
+      5.145579578830694e-05
      ],
      [
       "BRZE",
-      4.470741747391845e-05
+      4.944047967513142e-05
+     ],
+     [
+      "QTWO",
+      4.85152344927328e-05
      ],
      [
       "CCC",
-      4.360099035353093e-05
+      4.7929021887174955e-05
      ],
      [
       "CORZ",
-      3.752771665877061e-05
+      4.6043306458731824e-05
      ],
      [
       "WK",
-      3.645091007414402e-05
-     ],
-     [
-      "TDC",
-      3.5998899513907346e-05
+      3.878118487301218e-05
      ],
      [
       "DLB",
-      3.5502994400218174e-05
-     ],
-     [
-      "ALRM",
-      3.4108285353952415e-05
+      3.868095845791452e-05
      ],
      [
       "LIF",
-      3.241065913382442e-05
+      3.798934530512845e-05
      ],
      [
-      "AGYS",
-      3.176204041390146e-05
+      "ALRM",
+      3.7813328397491965e-05
      ],
      [
-      "KVYO",
-      3.0925415616497604e-05
-     ],
-     [
-      "SPSC",
-      3.0266137015939106e-05
-     ],
-     [
-      "FRSH",
-      2.9325191700621707e-05
+      "TDC",
+      3.767832960477552e-05
      ],
      [
       "QBTS",
-      2.8751955653047185e-05
+      3.683581627797082e-05
+     ],
+     [
+      "KVYO",
+      3.536621098879631e-05
+     ],
+     [
+      "AGYS",
+      3.4524525050764554e-05
+     ],
+     [
+      "SPSC",
+      3.22234123970519e-05
      ],
      [
       "AVPT",
-      2.815708144891663e-05
+      3.186202170523604e-05
+     ],
+     [
+      "FRSH",
+      3.116027107178299e-05
      ],
      [
       "PEGA",
-      2.734111633575717e-05
-     ],
-     [
-      "NCNO",
-      2.4552443874184537e-05
-     ],
-     [
-      "INTA",
-      2.425425320101281e-05
+      2.9669419860282463e-05
      ],
      [
       "ATEN",
-      2.4054146152497897e-05
+      2.7922044829392363e-05
      ],
      [
       "MARA",
-      2.2207261753103024e-05
-     ],
-     [
-      "APPN",
-      2.0471981819635888e-05
+      2.704926885657374e-05
      ],
      [
       "CIFR",
-      2.0048774284968872e-05
+      2.6760286784149943e-05
      ],
      [
-      "BLKB",
-      1.8849215847275527e-05
+      "INTA",
+      2.6580252327924078e-05
      ],
      [
-      "PRGS",
-      1.8224585590884113e-05
+      "NCNO",
+      2.5094253447834687e-05
+     ],
+     [
+      "APPN",
+      2.2243064901224826e-05
      ],
      [
       "FIVN",
-      1.811826227515528e-05
+      2.0958196364324823e-05
      ],
      [
       "ADEA",
-      1.6937190335747777e-05
+      2.044815656087912e-05
      ],
      [
-      "VYX",
-      1.539875251772632e-05
-     ],
-     [
-      "VERX",
-      1.4649394727682657e-05
-     ],
-     [
-      "AI",
-      1.4595947363797062e-05
-     ],
-     [
-      "BL",
-      1.4302271314739663e-05
-     ],
-     [
-      "CLSK",
-      1.4074681208973874e-05
+      "BLKB",
+      1.988885699071171e-05
      ],
      [
       "NN",
-      1.3135108749860464e-05
+      1.7129081551653402e-05
      ],
      [
-      "LSPD",
-      1.2547892005727868e-05
+      "AI",
+      1.700502927624056e-05
      ],
      [
-      "PD",
-      1.2204587966410836e-05
+      "CLSK",
+      1.687544189015735e-05
+     ],
+     [
+      "PRGS",
+      1.6774317204485442e-05
+     ],
+     [
+      "VYX",
+      1.6375556882220355e-05
+     ],
+     [
+      "VERX",
+      1.578833368569483e-05
+     ],
+     [
+      "BL",
+      1.4416606057350632e-05
      ],
      [
       "SOUN",
-      1.1862552168367469e-05
+      1.440950306251011e-05
+     ],
+     [
+      "LSPD",
+      1.3368948748570305e-05
+     ],
+     [
+      "PD",
+      1.3018680382203651e-05
      ],
      [
       "ASAN",
-      1.0020676539597038e-05
+      1.0671380694511471e-05
      ],
      [
       "ALKT",
-      9.748630451562879e-06
+      1.0519877825700759e-05
      ],
      [
       "CXM",
-      8.544326730782327e-06
+      9.007487137486548e-06
      ],
      [
       "AIP",
-      7.3255653938040155e-06
+      8.672885617440698e-06
      ]
     ],
     "forced_sellers": [
      [
       "PANW",
-      -0.011656246954224125
+      -0.017238028329424684
      ],
      [
       "PLTR",
-      -0.004688047801755982
-     ],
-     [
-      "MSFT",
-      -0.0035262620603713907
+      -0.0067739032301899205
      ]
     ],
     "metrics": {
-     "max_weight": 0.09665624695422413,
+     "max_weight": 0.10223802832942468,
      "n_constituents": 105.0,
      "names_over_4_5": 5.0,
-     "names_over_8_5": 3.0,
-     "sum_over_4_5": 0.4202137895363151,
-     "turnover": 0.01987055681635148
+     "names_over_8_5": 2.0,
+     "sum_over_4_5": 0.4260218748485729,
+     "turnover": 0.024011931559614577
     },
     "notes": [],
     "special_rebalance": null,
@@ -460,250 +459,266 @@
      "max_weight": 0.085,
      "names_over_4_5": 5.0,
      "names_over_8_5": 0.0,
-     "sum_over_4_5": 0.40432604019079854
+     "sum_over_4_5": 0.40823370206501064
     }
    },
    "decomposition": {
-    "curr_as_of": "2026-11-27",
+    "curr_as_of": "2026-12-01",
     "mode": "shares_and_prices",
-    "n_changes": 111,
-    "n_notable": 1,
+    "n_changes": 110,
+    "n_notable": 2,
     "notable": [
      {
-      "asset_class": "cash",
-      "classification": "exit",
-      "drift": 6.116399551399303e-08,
-      "name": "ETD USD BALANCE WITH R97871",
-      "price_return": 0.0,
-      "rel_share_change": null,
-      "shares_curr": null,
-      "shares_prev": -28720.0,
-      "ticker": "ETD_USD",
-      "total_change": 2.4926476055487023e-06,
-      "trade": 2.4314836100347093e-06,
-      "w_curr": 0.0,
-      "w_prev": -2.4926476055487023e-06
+      "asset_class": "equity",
+      "classification": "active_trade",
+      "drift": 6.807072639678294e-06,
+      "name": "TENABLE HOLDINGS INC",
+      "price_return": 0.028171997458165565,
+      "rel_share_change": 0.03811500387079758,
+      "shares_curr": 504575.0,
+      "shares_prev": 504575.0,
+      "ticker": "TENB",
+      "total_change": 8.389102132157211e-05,
+      "trade": 7.708394868189382e-05,
+      "w_curr": 0.002100635028412223,
+      "w_prev": 0.002016744007090651
+     },
+     {
+      "asset_class": "equity",
+      "classification": "active_trade",
+      "drift": 1.0963354954010313e-05,
+      "name": "CLEANSPARK",
+      "price_return": 0.046601941747572706,
+      "rel_share_change": 0.0381150038707978,
+      "shares_curr": 1177142.0,
+      "shares_prev": 1177142.0,
+      "ticker": "CLSK",
+      "total_change": 3.093234375261091e-05,
+      "trade": 1.9968988798600598e-05,
+      "w_curr": 0.0005441801836776536,
+      "w_prev": 0.0005132478399250427
      }
     ],
-    "prev_as_of": "2026-11-25",
-    "scale_factor": 1.0,
+    "prev_as_of": "2026-11-27",
+    "scale_factor": 0.9632844109480365,
     "summary": {
-     "active_trade_tickers": [],
+     "active_trade_tickers": [
+      "TENB",
+      "CLSK"
+     ],
      "classification_counts": {
-      "active_trade": 3,
-      "corporate_action_suspect": 0,
-      "entry": 0,
-      "exit": 1,
-      "flow_only": 107
-     },
-     "classification_counts_equity": {
-      "active_trade": 0,
+      "active_trade": 7,
       "corporate_action_suspect": 0,
       "entry": 0,
       "exit": 0,
-      "flow_only": 105
+      "flow_only": 103
+     },
+     "classification_counts_equity": {
+      "active_trade": 2,
+      "corporate_action_suspect": 0,
+      "entry": 0,
+      "exit": 0,
+      "flow_only": 103
      },
      "entries": [],
-     "exits": [
-      "ETD_USD"
-     ],
+     "exits": [],
      "fund_flow": {
-      "flow_pct_from_scale_factor": 0.0,
-      "flow_pct_from_shares_outstanding": -0.006150061500615034,
-      "flow_shares": -750000.0,
-      "implied_flow_usd_from_scale_factor": 0.0,
-      "scale_factor": 1.0,
-      "shares_outstanding_curr": 121200000.0,
-      "shares_outstanding_prev": 121950000.0
+      "flow_pct_from_scale_factor": -0.03671558905196348,
+      "flow_pct_from_shares_outstanding": -0.012376237623762387,
+      "flow_shares": -1500000.0,
+      "implied_flow_usd_from_scale_factor": -444387495.0908363,
+      "scale_factor": 0.9632844109480365,
+      "shares_outstanding_curr": 119700000.0,
+      "shares_outstanding_prev": 121200000.0
      },
-     "gross_drift": 0.007753795273304196,
-     "gross_total_change": 0.007770002913041422,
-     "gross_trade": 2.047258977693776e-05,
+     "gross_drift": 0.01996742740447336,
+     "gross_total_change": 0.0200607384110932,
+     "gross_trade": 0.00012665351733065722,
      "largest_drift_down": {
       "name": "MICROSOFT",
       "ticker": "MSFT",
-      "value": -0.0016879434132645865
+      "value": -0.005179509985824893
      },
      "largest_drift_up": {
-      "name": "PALANTIR TECHNOLOGIES CLASS A",
-      "ticker": "PLTR",
-      "value": 0.0023241650232118105
-     },
-     "largest_trade_down": {
-      "name": "ARTERIS INC",
-      "ticker": "AIP",
-      "value": 2.5433531471749475e-09
-     },
-     "largest_trade_up": {
       "name": "PALO ALTO NETWORKS",
       "ticker": "PANW",
-      "value": 9.195809007184197e-07
+      "value": 0.005588702563681325
      },
-     "n_active_trades": 0,
-     "n_changes": 111,
+     "largest_trade_down": {
+      "name": "MICROSOFT",
+      "ticker": "MSFT",
+      "value": -3.1816454507116454e-06
+     },
+     "largest_trade_up": {
+      "name": "TENABLE HOLDINGS INC",
+      "ticker": "TENB",
+      "value": 7.708394868189382e-05
+     },
+     "n_active_trades": 2,
+     "n_changes": 110,
      "n_corporate_action_suspects": 0,
      "n_curr": 110,
      "n_entries": 0,
      "n_equities": 105,
-     "n_exits": 1,
-     "n_prev": 111,
-     "portfolio_return": 0.025155010406637812,
-     "scale_factor": 1.0,
-     "sum_drift": 1.0967340249401318e-16,
-     "sum_trade": -8.225113434312883e-18,
-     "total_market_value_curr": 11811606067.13,
-     "total_market_value_prev": 11521885378.45
+     "n_exits": 0,
+     "n_prev": 110,
+     "portfolio_return": 0.02471330469627464,
+     "scale_factor": 0.9632844109480365,
+     "sum_drift": 9.651093401015498e-18,
+     "sum_trade": -3.3042755272390256e-17,
+     "total_market_value_curr": 11659364986.65,
+     "total_market_value_prev": 11811606067.13
     },
     "top_changes": [
      {
       "asset_class": "equity",
-      "classification": "flow_only",
-      "drift": 0.0023241650232118105,
-      "name": "PALANTIR TECHNOLOGIES CLASS A",
-      "price_return": 0.05244819365486886,
-      "rel_share_change": 0.0,
-      "shares_curr": 6148499.0,
-      "shares_prev": 6148499.0,
-      "ticker": "PLTR",
-      "total_change": 0.0023250183091439725,
-      "trade": 8.532859321619402e-07,
-      "w_curr": 0.08962261921144624,
-      "w_prev": 0.08729760090230226
+      "classification": "active_trade",
+      "drift": 6.807072639678294e-06,
+      "name": "TENABLE HOLDINGS INC",
+      "price_return": 0.028171997458165565,
+      "rel_share_change": 0.03811500387079758,
+      "shares_curr": 504575.0,
+      "shares_prev": 504575.0,
+      "ticker": "TENB",
+      "total_change": 8.389102132157211e-05,
+      "trade": 7.708394868189382e-05,
+      "w_curr": 0.002100635028412223,
+      "w_prev": 0.002016744007090651
      },
      {
       "asset_class": "equity",
       "classification": "flow_only",
-      "drift": -0.0016879434132645865,
-      "name": "MICROSOFT",
-      "price_return": 0.005960035107056116,
-      "rel_share_change": 0.0,
-      "shares_curr": 2120066.0,
-      "shares_prev": 2120066.0,
-      "ticker": "MSFT",
-      "total_change": -0.0016871011804822367,
-      "trade": 8.422327823498499e-07,
-      "w_curr": 0.08846168100777892,
-      "w_prev": 0.09014878218826115
-     },
-     {
-      "asset_class": "equity",
-      "classification": "flow_only",
-      "drift": 0.0010900460381589872,
-      "name": "APPLOVIN CLASS A",
-      "price_return": 0.05346351761446089,
-      "rel_share_change": 0.0,
-      "shares_curr": 1200215.0,
-      "shares_prev": 1200215.0,
-      "ticker": "APP",
-      "total_change": 0.0010904322525579005,
-      "trade": 3.8621439891334264e-07,
-      "w_curr": 0.04056500254299639,
-      "w_prev": 0.039474570290438486
-     },
-     {
-      "asset_class": "equity",
-      "classification": "flow_only",
-      "drift": 0.0009555425568844866,
-      "name": "CROWDSTRIKE HOLDINGS CLASS A",
-      "price_return": 0.0377448638318203,
-      "rel_share_change": 0.0,
-      "shares_curr": 4283248.0,
-      "shares_prev": 4283248.0,
-      "ticker": "CRWD",
-      "total_change": 0.0009562924528914996,
-      "trade": 7.498960070129179e-07,
-      "w_curr": 0.07876333331069606,
-      "w_prev": 0.07780704085780456
-     },
-     {
-      "asset_class": "equity",
-      "classification": "flow_only",
-      "drift": -0.0007578950043821836,
-      "name": "SALESFORCE",
-      "price_return": 0.005070736778053808,
-      "rel_share_change": 0.0,
-      "shares_curr": 2260149.0,
-      "shares_prev": 2260149.0,
-      "ticker": "CRM",
-      "total_change": -0.0007575339017685395,
-      "trade": 3.6110261364408203e-07,
-      "w_curr": 0.03792745294280305,
-      "w_prev": 0.03868498684457159
-     },
-     {
-      "asset_class": "equity",
-      "classification": "flow_only",
-      "drift": -0.0006785710619005569,
-      "name": "INTUIT",
-      "price_return": 0.0008096569998525815,
-      "rel_share_change": 0.0,
-      "shares_curr": 1211632.0,
-      "shares_prev": 1211632.0,
-      "ticker": "INTU",
-      "total_change": -0.0006783054718341973,
-      "trade": 2.6559006635965e-07,
-      "w_curr": 0.027895546482618196,
-      "w_prev": 0.028573851954452393
-     },
-     {
-      "asset_class": "equity",
-      "classification": "flow_only",
-      "drift": -0.0005980332744344244,
-      "name": "SERVICENOW",
-      "price_return": 0.00694444444444442,
-      "rel_share_change": 0.0,
-      "shares_curr": 4208938.0,
-      "shares_prev": 4208938.0,
-      "ticker": "NOW",
-      "total_change": -0.0005977184354491252,
-      "trade": 3.1483898529915955e-07,
-      "w_curr": 0.033068275743377035,
-      "w_prev": 0.03366599417882616
-     },
-     {
-      "asset_class": "equity",
-      "classification": "flow_only",
-      "drift": -0.0005809027979900641,
-      "name": "ADOBE INC",
-      "price_return": 0.008418159171927897,
-      "rel_share_change": 0.0,
-      "shares_curr": 1760775.0,
-      "shares_prev": 1760775.0,
-      "ticker": "ADBE",
-      "total_change": -0.0005805695623385537,
-      "trade": 3.332356515103885e-07,
-      "w_curr": 0.035000520665895485,
-      "w_prev": 0.03558109022823404
-     },
-     {
-      "asset_class": "equity",
-      "classification": "flow_only",
-      "drift": 0.0004419913841436675,
-      "name": "DATADOG INC CLASS A",
-      "price_return": 0.04739336492891,
-      "rel_share_change": 0.0,
-      "shares_curr": 1483476.0,
-      "shares_prev": 1483476.0,
-      "ticker": "DDOG",
-      "total_change": 0.00044218958341846887,
-      "trade": 1.981992748013861e-07,
-      "w_curr": 0.02081733386658278,
-      "w_prev": 0.020375144283164313
-     },
-     {
-      "asset_class": "equity",
-      "classification": "flow_only",
-      "drift": 0.0004374954511162099,
+      "drift": 0.005588702563681325,
       "name": "PALO ALTO NETWORKS",
-      "price_return": 0.029819733812545657,
-      "rel_share_change": 0.0,
-      "shares_curr": 3110570.0,
+      "price_return": 0.08400588940996845,
+      "rel_share_change": 6.477797764636861e-06,
+      "shares_curr": 2996383.0,
       "shares_prev": 3110570.0,
       "ticker": "PANW",
-      "total_change": 0.00043841503201692833,
-      "trade": 9.195809007184197e-07,
-      "w_curr": 0.09658573497255155,
-      "w_prev": 0.09614731994053462
+      "total_change": 0.005587238484751594,
+      "trade": -1.464078929730439e-06,
+      "w_curr": 0.10217297345730314,
+      "w_prev": 0.09658573497255155
+     },
+     {
+      "asset_class": "equity",
+      "classification": "flow_only",
+      "drift": -0.005179509985824893,
+      "name": "MICROSOFT",
+      "price_return": -0.03528456934158475,
+      "rel_share_change": -1.739668958034013e-05,
+      "shares_curr": 2042191.0,
+      "shares_prev": 2120066.0,
+      "ticker": "MSFT",
+      "total_change": -0.005182691631275604,
+      "trade": -3.1816454507116454e-06,
+      "w_curr": 0.08327898937650331,
+      "w_prev": 0.08846168100777892
+     },
+     {
+      "asset_class": "equity",
+      "classification": "flow_only",
+      "drift": 0.003681205165425902,
+      "name": "CROWDSTRIKE HOLDINGS CLASS A",
+      "price_return": 0.07260589318600363,
+      "rel_share_change": -2.488191547245222e-07,
+      "shares_curr": 4125985.0,
+      "shares_prev": 4283248.0,
+      "ticker": "CRWD",
+      "total_change": 0.003679469239066424,
+      "trade": -1.7359263594779462e-06,
+      "w_curr": 0.08244280254976248,
+      "w_prev": 0.07876333331069606
+     },
+     {
+      "asset_class": "equity",
+      "classification": "flow_only",
+      "drift": -0.0025389176123989735,
+      "name": "ADOBE INC",
+      "price_return": -0.049618808296775896,
+      "rel_share_change": 1.9981587934925216e-05,
+      "shares_curr": 1696161.0,
+      "shares_prev": 1760775.0,
+      "ticker": "ADBE",
+      "total_change": -0.002538944415957173,
+      "trade": -2.6803558199339772e-08,
+      "w_curr": 0.03246157624993831,
+      "w_prev": 0.035000520665895485
+     },
+     {
+      "asset_class": "equity",
+      "classification": "flow_only",
+      "drift": 0.002095527411369799,
+      "name": "PALANTIR TECHNOLOGIES CLASS A",
+      "price_return": 0.04867282337224843,
+      "rel_share_change": -7.975586302166882e-06,
+      "shares_curr": 5922706.0,
+      "shares_prev": 6148499.0,
+      "ticker": "PLTR",
+      "total_change": 0.0020928875528073987,
+      "trade": -2.6398585624004545e-06,
+      "w_curr": 0.09171550676425363,
+      "w_prev": 0.08962261921144624
+     },
+     {
+      "asset_class": "equity",
+      "classification": "flow_only",
+      "drift": 0.0018587229797276048,
+      "name": "APPLOVIN CLASS A",
+      "price_return": 0.07166654141930318,
+      "rel_share_change": 1.0033931638453453e-05,
+      "shares_curr": 1156160.0,
+      "shares_prev": 1200215.0,
+      "ticker": "APP",
+      "total_change": 0.0018582659425815731,
+      "trade": -4.570371460316247e-07,
+      "w_curr": 0.04242326848557796,
+      "w_prev": 0.04056500254299639
+     },
+     {
+      "asset_class": "equity",
+      "classification": "flow_only",
+      "drift": 0.0018413998961464076,
+      "name": "DATADOG INC CLASS A",
+      "price_return": 0.11535444947209661,
+      "rel_share_change": -9.130910100241252e-07,
+      "shares_curr": 1429008.0,
+      "shares_prev": 1483476.0,
+      "ticker": "DDOG",
+      "total_change": 0.00184090774970486,
+      "trade": -4.921464415476307e-07,
+      "w_curr": 0.02265824161628764,
+      "w_prev": 0.02081733386658278
+     },
+     {
+      "asset_class": "equity",
+      "classification": "flow_only",
+      "drift": -0.0016093614866464906,
+      "name": "SALESFORCE",
+      "price_return": -0.0187679733615862,
+      "rel_share_change": 1.5939012208754377e-05,
+      "shares_curr": 2177201.0,
+      "shares_prev": 2260149.0,
+      "ticker": "CRM",
+      "total_change": -0.0016095382900887592,
+      "trade": -1.7680344226861378e-07,
+      "w_curr": 0.03631791465271429,
+      "w_prev": 0.03792745294280305
+     },
+     {
+      "asset_class": "equity",
+      "classification": "flow_only",
+      "drift": -0.0015695115332387474,
+      "name": "SERVICENOW",
+      "price_return": -0.023922413793103448,
+      "rel_share_change": 7.31006346343932e-06,
+      "shares_curr": 4054434.0,
+      "shares_prev": 4208938.0,
+      "ticker": "NOW",
+      "total_change": -0.0015699366708372547,
+      "trade": -4.2513759850731914e-07,
+      "w_curr": 0.03149833907253978,
+      "w_prev": 0.033068275743377035
      }
     ]
    },
@@ -712,735 +727,735 @@
      "is_adr": false,
      "name": "PALO ALTO NETWORKS",
      "ticker": "PANW",
-     "weight_eq": 0.09665624695422413,
-     "weight_fund": 0.0966
+     "weight_eq": 0.10223802832942468,
+     "weight_fund": 0.10220000000000001
     },
     {
      "is_adr": false,
      "name": "PALANTIR TECHNOLOGIES CLASS A",
      "ticker": "PLTR",
-     "weight_eq": 0.08968804780175599,
-     "weight_fund": 0.08960000000000001
+     "weight_eq": 0.09177390323018993,
+     "weight_fund": 0.0917
     },
     {
      "is_adr": false,
      "name": "MICROSOFT",
      "ticker": "MSFT",
-     "weight_eq": 0.0885262620603714,
-     "weight_fund": 0.0885
+     "weight_eq": 0.08333201420118029,
+     "weight_fund": 0.0833
     },
     {
      "is_adr": false,
      "name": "CROWDSTRIKE HOLDINGS CLASS A",
      "ticker": "CRWD",
-     "weight_eq": 0.07882083412814549,
-     "weight_fund": 0.0788
+     "weight_eq": 0.08249529496332092,
+     "weight_fund": 0.0824
     },
     {
      "is_adr": false,
      "name": "ORACLE",
      "ticker": "ORCL",
-     "weight_eq": 0.0665223985918181,
-     "weight_fund": 0.0665
+     "weight_eq": 0.06618263412445709,
+     "weight_fund": 0.0661
     },
     {
      "is_adr": false,
      "name": "APPLOVIN CLASS A",
      "ticker": "APP",
-     "weight_eq": 0.04059461684076689,
-     "weight_fund": 0.0406
+     "weight_eq": 0.042450279936971806,
+     "weight_fund": 0.0424
     },
     {
      "is_adr": false,
      "name": "SALESFORCE",
      "ticker": "CRM",
-     "weight_eq": 0.03795514170934347,
-     "weight_fund": 0.0379
-    },
-    {
-     "is_adr": false,
-     "name": "ADOBE INC",
-     "ticker": "ADBE",
-     "weight_eq": 0.035026072638683445,
-     "weight_fund": 0.035
-    },
-    {
-     "is_adr": false,
-     "name": "SERVICENOW",
-     "ticker": "NOW",
-     "weight_eq": 0.03309241708944458,
-     "weight_fund": 0.0331
+     "weight_eq": 0.03634103874525566,
+     "weight_fund": 0.0363
     },
     {
      "is_adr": false,
      "name": "FORTINET",
      "ticker": "FTNT",
-     "weight_eq": 0.03226176611526412,
-     "weight_fund": 0.0322
+     "weight_eq": 0.03283906003280529,
+     "weight_fund": 0.032799999999999996
+    },
+    {
+     "is_adr": false,
+     "name": "ADOBE INC",
+     "ticker": "ADBE",
+     "weight_eq": 0.032482244961245674,
+     "weight_fund": 0.0325
+    },
+    {
+     "is_adr": false,
+     "name": "SERVICENOW",
+     "ticker": "NOW",
+     "weight_eq": 0.031518394478104166,
+     "weight_fund": 0.0315
     },
     {
      "is_adr": false,
      "name": "CADENCE DESIGN SYSTEMS",
      "ticker": "CDNS",
-     "weight_eq": 0.031410284244540856,
-     "weight_fund": 0.031400000000000004
+     "weight_eq": 0.03147882594779814,
+     "weight_fund": 0.0315
     },
     {
      "is_adr": false,
      "name": "SYNOPSYS",
      "ticker": "SNPS",
-     "weight_eq": 0.0301859876698192,
-     "weight_fund": 0.0302
+     "weight_eq": 0.030565645798863752,
+     "weight_fund": 0.0305
     },
     {
      "is_adr": false,
      "name": "INTUIT",
      "ticker": "INTU",
-     "weight_eq": 0.027915911500939875,
-     "weight_fund": 0.0279
+     "weight_eq": 0.027417512057538118,
+     "weight_fund": 0.0274
     },
     {
      "is_adr": false,
      "name": "DATADOG INC CLASS A",
      "ticker": "DDOG",
-     "weight_eq": 0.02083253146760005,
-     "weight_fund": 0.0208
+     "weight_eq": 0.022672668415870432,
+     "weight_fund": 0.0227
     },
     {
      "is_adr": false,
      "name": "AUTODESK",
      "ticker": "ADSK",
-     "weight_eq": 0.01994465446871549,
-     "weight_fund": 0.0199
+     "weight_eq": 0.019134522961095596,
+     "weight_fund": 0.0191
     },
     {
      "is_adr": false,
      "name": "ROPER TECHNOLOGIES",
      "ticker": "ROP",
-     "weight_eq": 0.01798019963810072,
-     "weight_fund": 0.018000000000000002
+     "weight_eq": 0.017484488205156235,
+     "weight_fund": 0.0175
     },
     {
      "is_adr": false,
      "name": "TAKE TWO INTERACTIVE SOFTWARE",
      "ticker": "TTWO",
-     "weight_eq": 0.015185931907433026,
-     "weight_fund": 0.0152
+     "weight_eq": 0.015498021534186541,
+     "weight_fund": 0.0155
     },
     {
      "is_adr": false,
      "name": "WORKDAY CLASS A",
      "ticker": "WDAY",
-     "weight_eq": 0.013723958890131125,
-     "weight_fund": 0.0137
+     "weight_eq": 0.01274925574599982,
+     "weight_fund": 0.0127
     },
     {
      "is_adr": false,
      "name": "STRATEGY INC CLASS A",
      "ticker": "MSTR",
-     "weight_eq": 0.011167829258818873,
-     "weight_fund": 0.011200000000000002
+     "weight_eq": 0.011400739035029049,
+     "weight_fund": 0.011399999999999999
     },
     {
      "is_adr": false,
      "name": "ZSCALER",
      "ticker": "ZS",
-     "weight_eq": 0.009447354368805706,
-     "weight_fund": 0.009399999999999999
+     "weight_eq": 0.009926863295187846,
+     "weight_fund": 0.009899999999999999
     },
     {
      "is_adr": false,
      "name": "ZOOM COMMUNICATIONS CLASS A",
      "ticker": "ZM",
-     "weight_eq": 0.008882840544073982,
-     "weight_fund": 0.0089
+     "weight_eq": 0.008771997286193612,
+     "weight_fund": 0.0088
     },
     {
      "is_adr": false,
      "name": "ATLASSIAN CORP CLASS A",
      "ticker": "TEAM",
-     "weight_eq": 0.008743430571607532,
-     "weight_fund": 0.0087
+     "weight_eq": 0.008541771982125345,
+     "weight_fund": 0.0085
     },
     {
      "is_adr": false,
      "name": "PTC",
      "ticker": "PTC",
-     "weight_eq": 0.008016353650912666,
-     "weight_fund": 0.008
-    },
-    {
-     "is_adr": false,
-     "name": "RUBRIK CLASS A",
-     "ticker": "RBRK",
-     "weight_eq": 0.006819287144822701,
-     "weight_fund": 0.0068000000000000005
+     "weight_eq": 0.007802690575415722,
+     "weight_fund": 0.0078000000000000005
     },
     {
      "is_adr": false,
      "name": "UNITY SOFTWARE",
      "ticker": "U",
-     "weight_eq": 0.006812385348371015,
-     "weight_fund": 0.0068000000000000005
+     "weight_eq": 0.00708494490087915,
+     "weight_fund": 0.0070999999999999995
     },
     {
      "is_adr": false,
      "name": "GEN DIGITAL",
      "ticker": "GEN",
-     "weight_eq": 0.006160501049125449,
-     "weight_fund": 0.0062
+     "weight_eq": 0.0060074009664055645,
+     "weight_fund": 0.006
+    },
+    {
+     "is_adr": false,
+     "name": "RUBRIK CLASS A",
+     "ticker": "RBRK",
+     "weight_eq": 0.0059444910844428265,
+     "weight_fund": 0.0059
     },
     {
      "is_adr": false,
      "name": "TYLER TECHNOLOGIES",
      "ticker": "TYL",
-     "weight_eq": 0.006037177988576378,
-     "weight_fund": 0.006
-    },
-    {
-     "is_adr": false,
-     "name": "DOCUSIGN",
-     "ticker": "DOCU",
-     "weight_eq": 0.005783615575546217,
-     "weight_fund": 0.0058
-    },
-    {
-     "is_adr": false,
-     "name": "FAIR ISAAC",
-     "ticker": "FICO",
-     "weight_eq": 0.005745647611940188,
+     "weight_eq": 0.005730210580441895,
      "weight_fund": 0.005699999999999999
     },
     {
      "is_adr": false,
      "name": "SAMSARA CLASS A",
      "ticker": "IOT",
-     "weight_eq": 0.00561293005083431,
-     "weight_fund": 0.005600000000000001
+     "weight_eq": 0.005527511762413337,
+     "weight_fund": 0.0055000000000000005
+    },
+    {
+     "is_adr": false,
+     "name": "FAIR ISAAC",
+     "ticker": "FICO",
+     "weight_eq": 0.005504085605180233,
+     "weight_fund": 0.0055000000000000005
+    },
+    {
+     "is_adr": false,
+     "name": "DOCUSIGN",
+     "ticker": "DOCU",
+     "weight_eq": 0.005442060179767913,
+     "weight_fund": 0.0054
     },
     {
      "is_adr": false,
      "name": "MANHATTAN ASSOCIATES",
      "ticker": "MANH",
-     "weight_eq": 0.005543035818475872,
-     "weight_fund": 0.0055000000000000005
+     "weight_eq": 0.005411663592039972,
+     "weight_fund": 0.0054
     },
     {
      "is_adr": false,
      "name": "DYNATRACE INC",
      "ticker": "DT",
-     "weight_eq": 0.005146442177487071,
-     "weight_fund": 0.0051
+     "weight_eq": 0.005041898817530774,
+     "weight_fund": 0.005
     },
     {
      "is_adr": false,
      "name": "TRIMBLE INC",
      "ticker": "TRMB",
-     "weight_eq": 0.004881356959852732,
-     "weight_fund": 0.0049
-    },
-    {
-     "is_adr": false,
-     "name": "NUTANIX CLASS A",
-     "ticker": "NTNX",
-     "weight_eq": 0.00471735696434658,
+     "weight_eq": 0.004741784513185778,
      "weight_fund": 0.004699999999999999
     },
     {
      "is_adr": false,
      "name": "GUIDEWIRE SOFTWARE",
      "ticker": "GWRE",
-     "weight_eq": 0.004709107577930073,
+     "weight_eq": 0.0046558513757871105,
      "weight_fund": 0.004699999999999999
     },
     {
      "is_adr": false,
-     "name": "HUBSPOT",
-     "ticker": "HUBS",
-     "weight_eq": 0.003882445281415301,
-     "weight_fund": 0.0039000000000000003
+     "name": "NUTANIX CLASS A",
+     "ticker": "NTNX",
+     "weight_eq": 0.004653535479377375,
+     "weight_fund": 0.004699999999999999
     },
     {
      "is_adr": false,
      "name": "CIRCLE INTERNET GROUP INC CLASS A",
      "ticker": "CRCL",
-     "weight_eq": 0.0037333773886846808,
+     "weight_eq": 0.0036598475425768423,
+     "weight_fund": 0.0037
+    },
+    {
+     "is_adr": false,
+     "name": "HUBSPOT",
+     "ticker": "HUBS",
+     "weight_eq": 0.0036538013053423616,
      "weight_fund": 0.0037
     },
     {
      "is_adr": false,
      "name": "PROCORE TECHNOLOGIES",
      "ticker": "PCOR",
-     "weight_eq": 0.0034865294161801055,
-     "weight_fund": 0.0034999999999999996
+     "weight_eq": 0.003592658254424815,
+     "weight_fund": 0.0036
     },
     {
      "is_adr": false,
      "name": "SENTINELONE INC CLASS A",
      "ticker": "S",
-     "weight_eq": 0.003196137785805894,
+     "weight_eq": 0.0032026271184689183,
      "weight_fund": 0.0032
     },
     {
      "is_adr": false,
      "name": "BITMINE IMMERSION TECHNOLOGIES",
      "ticker": "BMNR",
-     "weight_eq": 0.0031422499730444585,
+     "weight_eq": 0.003139048903510697,
      "weight_fund": 0.0031
-    },
-    {
-     "is_adr": true,
-     "name": "DESCARTES SYSTEMS GROUP",
-     "ticker": "DSGX",
-     "weight_eq": 0.0029644278757645494,
-     "weight_fund": 0.003
-    },
-    {
-     "is_adr": false,
-     "name": "ELASTIC",
-     "ticker": "ESTC",
-     "weight_eq": 0.0028934850344787214,
-     "weight_fund": 0.0029
     },
     {
      "is_adr": false,
      "name": "ZETA GLOBAL HOLDINGS CLASS A",
      "ticker": "ZETA",
-     "weight_eq": 0.0028508948850524433,
+     "weight_eq": 0.0030508978773652285,
+     "weight_fund": 0.003
+    },
+    {
+     "is_adr": true,
+     "name": "DESCARTES SYSTEMS GROUP",
+     "ticker": "DSGX",
+     "weight_eq": 0.0029090298207887864,
+     "weight_fund": 0.0029
+    },
+    {
+     "is_adr": false,
+     "name": "ELASTIC",
+     "ticker": "ESTC",
+     "weight_eq": 0.0027883107713531485,
      "weight_fund": 0.0028000000000000004
-    },
-    {
-     "is_adr": false,
-     "name": "QUALYS",
-     "ticker": "QLYS",
-     "weight_eq": 0.0026791283299656024,
-     "weight_fund": 0.0027
-    },
-    {
-     "is_adr": false,
-     "name": "BENTLEY SYSTEMS CLASS B",
-     "ticker": "BSY",
-     "weight_eq": 0.002601261678313449,
-     "weight_fund": 0.0026
-    },
-    {
-     "is_adr": false,
-     "name": "GITLAB CLASS A",
-     "ticker": "GTLB",
-     "weight_eq": 0.002582728314980321,
-     "weight_fund": 0.0026
-    },
-    {
-     "is_adr": false,
-     "name": "COMMVAULT SYSTEMS",
-     "ticker": "CVLT",
-     "weight_eq": 0.002562812818738378,
-     "weight_fund": 0.0026
-    },
-    {
-     "is_adr": false,
-     "name": "INTERDIGITAL INC",
-     "ticker": "IDCC",
-     "weight_eq": 0.00252103338257448,
-     "weight_fund": 0.0025
-    },
-    {
-     "is_adr": false,
-     "name": "BOX INC CLASS A",
-     "ticker": "BOX",
-     "weight_eq": 0.0024321460380989333,
-     "weight_fund": 0.0024
-    },
-    {
-     "is_adr": false,
-     "name": "RIOT PLATFORMS",
-     "ticker": "RIOT",
-     "weight_eq": 0.0022851245184767046,
-     "weight_fund": 0.0023
     },
     {
      "is_adr": false,
      "name": "HUT CORP",
      "ticker": "HUT",
-     "weight_eq": 0.0022082733138140227,
-     "weight_fund": 0.0022
+     "weight_eq": 0.0026665406185260115,
+     "weight_fund": 0.0027
+    },
+    {
+     "is_adr": false,
+     "name": "GITLAB CLASS A",
+     "ticker": "GTLB",
+     "weight_eq": 0.002630745045102024,
+     "weight_fund": 0.0026
+    },
+    {
+     "is_adr": false,
+     "name": "QUALYS",
+     "ticker": "QLYS",
+     "weight_eq": 0.002628002291240065,
+     "weight_fund": 0.0026
+    },
+    {
+     "is_adr": false,
+     "name": "RIOT PLATFORMS",
+     "ticker": "RIOT",
+     "weight_eq": 0.002512803827788973,
+     "weight_fund": 0.0025
+    },
+    {
+     "is_adr": false,
+     "name": "COMMVAULT SYSTEMS",
+     "ticker": "CVLT",
+     "weight_eq": 0.0024783721570080046,
+     "weight_fund": 0.0025
+    },
+    {
+     "is_adr": false,
+     "name": "BENTLEY SYSTEMS CLASS B",
+     "ticker": "BSY",
+     "weight_eq": 0.0024744582562875386,
+     "weight_fund": 0.0025
+    },
+    {
+     "is_adr": false,
+     "name": "INTERDIGITAL INC",
+     "ticker": "IDCC",
+     "weight_eq": 0.002460746537279034,
+     "weight_fund": 0.0025
     },
     {
      "is_adr": false,
      "name": "SNAP INC CLASS A",
      "ticker": "SNAP",
-     "weight_eq": 0.0021832423296036696,
-     "weight_fund": 0.0022
+     "weight_eq": 0.0024382110235456984,
+     "weight_fund": 0.0024
     },
     {
-     "is_adr": true,
-     "name": "OPEN TEXT",
-     "ticker": "OTEX",
-     "weight_eq": 0.0021763514303913363,
-     "weight_fund": 0.0022
+     "is_adr": false,
+     "name": "BOX INC CLASS A",
+     "ticker": "BOX",
+     "weight_eq": 0.002316959732544676,
+     "weight_fund": 0.0023
     },
     {
      "is_adr": false,
      "name": "AURORA INNOVATION CLASS A",
      "ticker": "AUR",
-     "weight_eq": 0.0021646971938291794,
+     "weight_eq": 0.0021963174865886406,
      "weight_fund": 0.0022
-    },
-    {
-     "is_adr": false,
-     "name": "VARONIS SYSTEMS",
-     "ticker": "VRNS",
-     "weight_eq": 0.0021380086058183424,
-     "weight_fund": 0.0021
-    },
-    {
-     "is_adr": false,
-     "name": "TENABLE HOLDINGS INC",
-     "ticker": "TENB",
-     "weight_eq": 0.0020182163219879456,
-     "weight_fund": 0.002
-    },
-    {
-     "is_adr": false,
-     "name": "CLEAR SECURE CLASS A",
-     "ticker": "YOU",
-     "weight_eq": 0.002000945659108137,
-     "weight_fund": 0.002
     },
     {
      "is_adr": true,
      "name": "BLACKBERRY",
      "ticker": "BB",
-     "weight_eq": 0.0019937621145414606,
+     "weight_eq": 0.0021582506848299523,
+     "weight_fund": 0.0022
+    },
+    {
+     "is_adr": false,
+     "name": "TENABLE HOLDINGS INC",
+     "ticker": "TENB",
+     "weight_eq": 0.002101972530283053,
+     "weight_fund": 0.0021
+    },
+    {
+     "is_adr": false,
+     "name": "VARONIS SYSTEMS",
+     "ticker": "VRNS",
+     "weight_eq": 0.00208868745159566,
+     "weight_fund": 0.0021
+    },
+    {
+     "is_adr": false,
+     "name": "CLEAR SECURE CLASS A",
+     "ticker": "YOU",
+     "weight_eq": 0.0020522982786153085,
+     "weight_fund": 0.0021
+    },
+    {
+     "is_adr": false,
+     "name": "TERAWULF",
+     "ticker": "WULF",
+     "weight_eq": 0.0020502011782754567,
+     "weight_fund": 0.002
+    },
+    {
+     "is_adr": true,
+     "name": "OPEN TEXT",
+     "ticker": "OTEX",
+     "weight_eq": 0.002050107832494736,
      "weight_fund": 0.002
     },
     {
      "is_adr": false,
      "name": "DROPBOX INC CLASS A",
      "ticker": "DBX",
-     "weight_eq": 0.0019833526804244337,
-     "weight_fund": 0.002
-    },
-    {
-     "is_adr": false,
-     "name": "ACI WORLDWIDE",
-     "ticker": "ACIW",
-     "weight_eq": 0.001979478644902366,
-     "weight_fund": 0.002
+     "weight_eq": 0.0019212358694019706,
+     "weight_fund": 0.0019
     },
     {
      "is_adr": false,
      "name": "RINGCENTRAL CLASS A",
      "ticker": "RNG",
-     "weight_eq": 0.0019745994267396654,
-     "weight_fund": 0.002
+     "weight_eq": 0.0019006940063361415,
+     "weight_fund": 0.0019
     },
     {
      "is_adr": false,
      "name": "UIPATH INC CLASS A",
      "ticker": "PATH",
-     "weight_eq": 0.001958886903027661,
-     "weight_fund": 0.002
-    },
-    {
-     "is_adr": false,
-     "name": "APPFOLIO CLASS A",
-     "ticker": "APPF",
-     "weight_eq": 0.0019494207545200598,
+     "weight_eq": 0.0018540074813435028,
      "weight_fund": 0.0019
     },
     {
      "is_adr": false,
      "name": "BILL HOLDINGS",
      "ticker": "BILL",
-     "weight_eq": 0.0018691189333398298,
-     "weight_fund": 0.0019
+     "weight_eq": 0.00183496969750531,
+     "weight_fund": 0.0018
     },
     {
      "is_adr": false,
-     "name": "TERAWULF",
-     "ticker": "WULF",
-     "weight_eq": 0.0017747859142045893,
+     "name": "APPFOLIO CLASS A",
+     "ticker": "APPF",
+     "weight_eq": 0.0018127716801855836,
+     "weight_fund": 0.0018
+    },
+    {
+     "is_adr": false,
+     "name": "ACI WORLDWIDE",
+     "ticker": "ACIW",
+     "weight_eq": 0.0017818347423754776,
      "weight_fund": 0.0018
     },
     {
      "is_adr": false,
      "name": "SERVICETITAN CLASS A",
      "ticker": "TTAN",
-     "weight_eq": 0.0017532995049122642,
-     "weight_fund": 0.0018
-    },
-    {
-     "is_adr": false,
-     "name": "Q2 HOLDINGS INC",
-     "ticker": "QTWO",
-     "weight_eq": 0.0016530361440697352,
+     "weight_eq": 0.0016603448568950007,
      "weight_fund": 0.0017000000000000001
     },
     {
      "is_adr": false,
      "name": "BRAZE CLASS A",
      "ticker": "BRZE",
-     "weight_eq": 0.001631492516222,
+     "weight_eq": 0.0015953158413630163,
+     "weight_fund": 0.0016
+    },
+    {
+     "is_adr": false,
+     "name": "Q2 HOLDINGS INC",
+     "ticker": "QTWO",
+     "weight_eq": 0.0015654605829528104,
      "weight_fund": 0.0016
     },
     {
      "is_adr": false,
      "name": "CCC INTELLIGENT SOLUTIONS HOLDINGS",
      "ticker": "CCC",
-     "weight_eq": 0.0015911160492137991,
-     "weight_fund": 0.0016
+     "weight_eq": 0.0015465450250496792,
+     "weight_fund": 0.0015
     },
     {
      "is_adr": false,
      "name": "CORE SCIENTIFIC INC",
      "ticker": "CORZ",
-     "weight_eq": 0.001369486146575162,
-     "weight_fund": 0.0014000000000000002
+     "weight_eq": 0.001485697886934013,
+     "weight_fund": 0.0015
     },
     {
      "is_adr": false,
      "name": "WORKIVA CLASS A",
      "ticker": "WK",
-     "weight_eq": 0.0013301906116617074,
-     "weight_fund": 0.0013
-    },
-    {
-     "is_adr": false,
-     "name": "TERADATA",
-     "ticker": "TDC",
-     "weight_eq": 0.0013136955446695368,
+     "weight_eq": 0.0012513680890896294,
      "weight_fund": 0.0013
     },
     {
      "is_adr": false,
      "name": "DOLBY LABORATORIES CLASS A",
      "ticker": "DLB",
-     "weight_eq": 0.0012955986487302356,
-     "weight_fund": 0.0013
-    },
-    {
-     "is_adr": false,
-     "name": "ALARM.COM HOLDINGS",
-     "ticker": "ALRM",
-     "weight_eq": 0.001244702007862601,
+     "weight_eq": 0.0012481340430451932,
      "weight_fund": 0.0012
     },
     {
      "is_adr": false,
      "name": "LIFE360",
      "ticker": "LIF",
-     "weight_eq": 0.0011827511140294494,
+     "weight_eq": 0.0012258174832952766,
      "weight_fund": 0.0012
     },
     {
      "is_adr": false,
-     "name": "AGILYSYS INC",
-     "ticker": "AGYS",
-     "weight_eq": 0.001159081292616636,
+     "name": "ALARM.COM HOLDINGS",
+     "ticker": "ALRM",
+     "weight_eq": 0.001220137874947113,
+     "weight_fund": 0.0012
+    },
+    {
+     "is_adr": false,
+     "name": "TERADATA",
+     "ticker": "TDC",
+     "weight_eq": 0.0012157818146094983,
+     "weight_fund": 0.0012
+    },
+    {
+     "is_adr": false,
+     "name": "D WAVE QUANTUM",
+     "ticker": "QBTS",
+     "weight_eq": 0.0011885960982563665,
      "weight_fund": 0.0012
     },
     {
      "is_adr": false,
      "name": "KLAVIYO SERIES A",
      "ticker": "KVYO",
-     "weight_eq": 0.001128550629631088,
+     "weight_eq": 0.0011411757533532345,
+     "weight_fund": 0.0011
+    },
+    {
+     "is_adr": false,
+     "name": "AGILYSYS INC",
+     "ticker": "AGYS",
+     "weight_eq": 0.0011140167346863894,
      "weight_fund": 0.0011
     },
     {
      "is_adr": false,
      "name": "SPS COMMERCE",
      "ticker": "SPSC",
-     "weight_eq": 0.0011044918008350857,
-     "weight_fund": 0.0011
-    },
-    {
-     "is_adr": false,
-     "name": "FRESHWORKS CLASS A",
-     "ticker": "FRSH",
-     "weight_eq": 0.0010701542048196153,
-     "weight_fund": 0.0011
-    },
-    {
-     "is_adr": false,
-     "name": "D WAVE QUANTUM",
-     "ticker": "QBTS",
-     "weight_eq": 0.0010492352975221336,
+     "weight_eq": 0.0010397658072408954,
      "weight_fund": 0.001
     },
     {
      "is_adr": false,
      "name": "AVEPOINT CLASS A",
      "ticker": "AVPT",
-     "weight_eq": 0.0010275267563678928,
+     "weight_eq": 0.0010281046684460634,
+     "weight_fund": 0.001
+    },
+    {
+     "is_adr": false,
+     "name": "FRESHWORKS CLASS A",
+     "ticker": "FRSH",
+     "weight_eq": 0.0010054609985304303,
      "weight_fund": 0.001
     },
     {
      "is_adr": false,
      "name": "PEGASYSTEMS",
      "ticker": "PEGA",
-     "weight_eq": 0.0009977500201832404,
+     "weight_eq": 0.0009573551029070396,
      "weight_fund": 0.001
-    },
-    {
-     "is_adr": false,
-     "name": "NCINO",
-     "ticker": "NCNO",
-     "weight_eq": 0.0008959839485038767,
-     "weight_fund": 0.0009
-    },
-    {
-     "is_adr": false,
-     "name": "INTAPP",
-     "ticker": "INTA",
-     "weight_eq": 0.0008851021781137483,
-     "weight_fund": 0.0009
     },
     {
      "is_adr": false,
      "name": "A10 NETWORKS",
      "ticker": "ATEN",
-     "weight_eq": 0.0008777997399381186,
+     "weight_eq": 0.0009009718500361504,
      "weight_fund": 0.0009
     },
     {
      "is_adr": false,
      "name": "MARA HOLDINGS",
      "ticker": "MARA",
-     "weight_eq": 0.0008104020183475622,
+     "weight_eq": 0.0008728096367132302,
+     "weight_fund": 0.0009
+    },
+    {
+     "is_adr": false,
+     "name": "CIPHER DIGITAL INC",
+     "ticker": "CIFR",
+     "weight_eq": 0.0008634849359611949,
+     "weight_fund": 0.0009
+    },
+    {
+     "is_adr": false,
+     "name": "INTAPP",
+     "ticker": "INTA",
+     "weight_eq": 0.0008576756917569399,
+     "weight_fund": 0.0009
+    },
+    {
+     "is_adr": false,
+     "name": "NCINO",
+     "ticker": "NCNO",
+     "weight_eq": 0.0008097263682626825,
      "weight_fund": 0.0008
     },
     {
      "is_adr": false,
      "name": "APPIAN CORP CLASS A",
      "ticker": "APPN",
-     "weight_eq": 0.0007470770404140116,
-     "weight_fund": 0.0007000000000000001
-    },
-    {
-     "is_adr": false,
-     "name": "CIPHER DIGITAL INC",
-     "ticker": "CIFR",
-     "weight_eq": 0.0007316330723963821,
-     "weight_fund": 0.0007000000000000001
-    },
-    {
-     "is_adr": false,
-     "name": "BLACKBAUD",
-     "ticker": "BLKB",
-     "weight_eq": 0.0006878579960344037,
-     "weight_fund": 0.0007000000000000001
-    },
-    {
-     "is_adr": false,
-     "name": "PROGRESS SOFTWARE CORP",
-     "ticker": "PRGS",
-     "weight_eq": 0.0006650635774280767,
+     "weight_eq": 0.0007177259207547399,
      "weight_fund": 0.0007000000000000001
     },
     {
      "is_adr": false,
      "name": "FIVE9",
      "ticker": "FIVN",
-     "weight_eq": 0.0006611835569815195,
+     "weight_eq": 0.000676266550933603,
      "weight_fund": 0.0007000000000000001
     },
     {
      "is_adr": false,
      "name": "ADEIA",
      "ticker": "ADEA",
-     "weight_eq": 0.0006180831020874896,
+     "weight_eq": 0.0006598088914709703,
+     "weight_fund": 0.0007000000000000001
+    },
+    {
+     "is_adr": false,
+     "name": "BLACKBAUD",
+     "ticker": "BLKB",
+     "weight_eq": 0.0006417617473045174,
      "weight_fund": 0.0006
     },
     {
      "is_adr": false,
-     "name": "NCR VOYIX",
-     "ticker": "VYX",
-     "weight_eq": 0.000561941416242204,
+     "name": "NEXTNAV",
+     "ticker": "NN",
+     "weight_eq": 0.000552710963301933,
      "weight_fund": 0.0006
-    },
-    {
-     "is_adr": false,
-     "name": "VERTEX CLASS A",
-     "ticker": "VERX",
-     "weight_eq": 0.0005345953583505321,
-     "weight_fund": 0.0005
     },
     {
      "is_adr": false,
      "name": "C3 AI CLASS A",
      "ticker": "AI",
-     "weight_eq": 0.000532644921955004,
-     "weight_fund": 0.0005
-    },
-    {
-     "is_adr": false,
-     "name": "BLACKLINE",
-     "ticker": "BL",
-     "weight_eq": 0.0005219279022007269,
+     "weight_eq": 0.0005487081186405615,
      "weight_fund": 0.0005
     },
     {
      "is_adr": false,
      "name": "CLEANSPARK",
      "ticker": "CLSK",
-     "weight_eq": 0.0005136225342035772,
+     "weight_eq": 0.0005445266703371127,
      "weight_fund": 0.0005
     },
     {
      "is_adr": false,
-     "name": "NEXTNAV",
-     "ticker": "NN",
-     "weight_eq": 0.0004793350373606618,
+     "name": "PROGRESS SOFTWARE CORP",
+     "ticker": "PRGS",
+     "weight_eq": 0.0005412636394347954,
+     "weight_fund": 0.0005
+    },
+    {
+     "is_adr": false,
+     "name": "NCR VOYIX",
+     "ticker": "VYX",
+     "weight_eq": 0.0005283966797451526,
+     "weight_fund": 0.0005
+    },
+    {
+     "is_adr": false,
+     "name": "VERTEX CLASS A",
+     "ticker": "VERX",
+     "weight_eq": 0.0005094485126968447,
+     "weight_fund": 0.0005
+    },
+    {
+     "is_adr": false,
+     "name": "BLACKLINE",
+     "ticker": "BL",
+     "weight_eq": 0.0004651864256395954,
+     "weight_fund": 0.0005
+    },
+    {
+     "is_adr": false,
+     "name": "SOUNDHOUND AI CLASS A",
+     "ticker": "SOUN",
+     "weight_eq": 0.00046495723044843345,
      "weight_fund": 0.0005
     },
     {
      "is_adr": true,
      "name": "LIGHTSPEED COMMERCE",
      "ticker": "LSPD",
-     "weight_eq": 0.00045790593727874663,
-     "weight_fund": 0.0005
+     "weight_eq": 0.0004313812459164355,
+     "weight_fund": 0.0004
     },
     {
      "is_adr": false,
      "name": "PAGERDUTY",
      "ticker": "PD",
-     "weight_eq": 0.00044537786022617887,
-     "weight_fund": 0.0004
-    },
-    {
-     "is_adr": false,
-     "name": "SOUNDHOUND AI CLASS A",
-     "ticker": "SOUN",
-     "weight_eq": 0.0004328960646692477,
+     "weight_eq": 0.00042007899566998136,
      "weight_fund": 0.0004
     },
     {
      "is_adr": false,
      "name": "ASANA CLASS A",
      "ticker": "ASAN",
-     "weight_eq": 0.00036568112643436745,
-     "weight_fund": 0.0004
+     "weight_eq": 0.00034433773262383454,
+     "weight_fund": 0.0003
     },
     {
      "is_adr": false,
      "name": "ALKAMI TECHNOLOGY",
      "ticker": "ALKT",
-     "weight_eq": 0.00035575344146007384,
-     "weight_fund": 0.0004
+     "weight_eq": 0.00033944912862537513,
+     "weight_fund": 0.0003
     },
     {
      "is_adr": false,
      "name": "SPRINKLR CLASS A",
      "ticker": "CXM",
-     "weight_eq": 0.00031180519710312653,
+     "weight_eq": 0.0002906482100442451,
      "weight_fund": 0.0003
     },
     {
      "is_adr": false,
      "name": "ARTERIS INC",
      "ticker": "AIP",
-     "weight_eq": 0.0002673293558962206,
+     "weight_eq": 0.00027985148822882555,
      "weight_fund": 0.0003
     }
    ],
@@ -1448,9 +1463,9 @@
    "etf": "IGV",
    "fund": {
     "nav": null,
-    "prev_shares_outstanding": 121950000.0,
-    "shares_outstanding": 121200000.0,
-    "total_net_assets": 11811481017.999996
+    "prev_shares_outstanding": 121200000.0,
+    "shares_outstanding": 119700000.0,
+    "total_net_assets": 11659235546.689997
    },
    "index_id": "IGV",
    "next_events": [
@@ -1461,8 +1476,8 @@
      "kind": "semiannual_reconstitution",
      "notes": "Semi-annual membership reconstitution; eligibility as of the last trading day of the prior month; effective with the quarterly rebalance (pricing reference 2026-12-10).",
      "reference_date": "2026-11-30",
-     "trading_days_to_reference": -1,
-     "trading_days_to_trade": 13
+     "trading_days_to_reference": -2,
+     "trading_days_to_trade": 12
     },
     {
      "announcement_date": null,
@@ -1471,8 +1486,8 @@
      "kind": "quarterly_rebalance",
      "notes": "Quarterly re-capping (8.5% single, 4.5%/45% aggregate); index shares computed from closing prices on the Thursday before the second Friday; applied after the close on the third Friday. Announcement rule not published.",
      "reference_date": "2026-12-10",
-     "trading_days_to_reference": 7,
-     "trading_days_to_trade": 13
+     "trading_days_to_reference": 6,
+     "trading_days_to_trade": 12
     },
     {
      "announcement_date": null,
@@ -1481,19 +1496,18 @@
      "kind": "quarterly_rebalance",
      "notes": "Quarterly re-capping (8.5% single, 4.5%/45% aggregate); index shares computed from closing prices on the Thursday before the second Friday; applied after the close on the third Friday. Announcement rule not published.",
      "reference_date": "2027-03-11",
-     "trading_days_to_reference": 68,
-     "trading_days_to_trade": 74
+     "trading_days_to_reference": 67,
+     "trading_days_to_trade": 73
     }
    ],
-   "prev_as_of": "2026-11-25",
+   "prev_as_of": "2026-11-27",
    "source": "blackrock-fund-document-csv",
    "warnings": [
-    "snapshot as of 2026-11-27 is 1 trading day(s) older than the last completed session 2026-11-30",
-    "decomposition: ETD_USD: exited; previous price used for its counterfactual value"
+    "decomposition spans 2 sessions (2026-11-27 -> 2026-12-01): the drift/trade split and the active-trade flags cover the whole gap, not one day"
    ]
   },
   "QQQ": {
-   "as_of": "2026-11-25",
+   "as_of": "2026-12-01",
    "caps": {
     "binding_constraints": [],
     "breaches": [],
@@ -1502,49 +1516,49 @@
     "forced_buyers": [],
     "forced_sellers": [],
     "metrics": {
-     "max_company_weight": 0.09196013337467271,
-     "max_security_weight": 0.09196013337467271,
+     "max_company_weight": 0.08595757355459702,
+     "max_security_weight": 0.08595757355459702,
      "n_companies": 100.0,
      "n_constituents": 101.0,
      "names_over_4_5": 5.0,
-     "sum_over_4_5": 0.3219771680981013,
-     "top5_security_sum": 0.302426258398255,
-     "turnover": 3.2526065174565133e-18
+     "sum_over_4_5": 0.3131104701959788,
+     "top5_security_sum": 0.29435085510153225,
+     "turnover": 3.3610267347050637e-18
     },
     "notes": [],
     "special_rebalance": {
      "metrics": {
-      "max_company_weight": 0.09196013337467271,
-      "sum_over_4_5": 0.3219771680981013
+      "max_company_weight": 0.08595757355459702,
+      "sum_over_4_5": 0.3131104701959788
      },
      "reasons": [],
      "triggered": false
     },
     "target_metrics": {
-     "max_company_weight": 0.09196013337467271,
-     "max_security_weight": 0.09196013337467271,
+     "max_company_weight": 0.08595757355459702,
+     "max_security_weight": 0.08595757355459702,
      "n_companies": 100.0,
      "names_over_4_5": 5.0,
-     "sum_over_4_5": 0.3219771680981013,
-     "top5_security_sum": 0.302426258398255
+     "sum_over_4_5": 0.3131104701959788,
+     "top5_security_sum": 0.29435085510153225
     }
    },
    "decomposition": {
-    "curr_as_of": "2026-11-25",
+    "curr_as_of": "2026-12-01",
     "mode": "shares_and_prices",
     "n_changes": 106,
     "n_notable": 0,
     "notable": [],
-    "prev_as_of": "2026-11-24",
-    "scale_factor": 1.006543657048349,
+    "prev_as_of": "2026-11-25",
+    "scale_factor": 0.9955634335329903,
     "summary": {
      "active_trade_tickers": [],
      "classification_counts": {
-      "active_trade": 4,
+      "active_trade": 2,
       "corporate_action_suspect": 0,
       "entry": 0,
       "exit": 0,
-      "flow_only": 102
+      "flow_only": 104
      },
      "classification_counts_equity": {
       "active_trade": 0,
@@ -1556,42 +1570,42 @@
      "entries": [],
      "exits": [],
      "fund_flow": {
-      "flow_pct_from_net_assets": 0.006540398062248889,
-      "flow_pct_from_scale_factor": 0.0065436570483490275,
-      "flow_pct_from_shares_outstanding": 0.0065429968363532875,
-      "flow_shares": 4550000.0,
-      "implied_flow_usd_from_net_assets": 2901504226.2332153,
-      "implied_flow_usd_from_scale_factor": 2884486788.411756,
-      "implied_flow_usd_from_shares_outstanding": 2884308363.2999997,
-      "net_assets_curr": 443708052251.87,
-      "net_assets_prev": 443628078691.52,
-      "portfolio_return": -0.006360126424380774,
-      "scale_factor": 1.006543657048349,
-      "shares_outstanding_curr": 699950000.0,
-      "shares_outstanding_prev": 695400000.0
+      "flow_pct_from_net_assets": -0.0052634951062667185,
+      "flow_pct_from_scale_factor": -0.004436566467009739,
+      "flow_pct_from_shares_outstanding": -0.0050717908422029945,
+      "flow_shares": -3550000.0,
+      "implied_flow_usd_from_net_assets": -2335455161.638855,
+      "implied_flow_usd_from_scale_factor": -2079946199.7597964,
+      "implied_flow_usd_from_shares_outstanding": -2377967003.0,
+      "net_assets_curr": 466483442340.8,
+      "net_assets_prev": 443708052251.87,
+      "portfolio_return": 0.05659317004306863,
+      "scale_factor": 0.9955634335329903,
+      "shares_outstanding_curr": 696400000.0,
+      "shares_outstanding_prev": 699950000.0
      },
-     "gross_drift": 0.008718389324402765,
-     "gross_total_change": 0.008821523557598299,
-     "gross_trade": 0.0001265134470911531,
+     "gross_drift": 0.028160436694968802,
+     "gross_total_change": 0.028462179999999997,
+     "gross_trade": 0.0005740532763245027,
      "largest_drift_down": {
-      "name": "NVIDIA Corp",
-      "ticker": "NVDA",
-      "value": -0.002172887891391556
-     },
-     "largest_drift_up": {
-      "name": "Meta Platforms Inc",
-      "ticker": "META",
-      "value": 0.0012533475892578458
-     },
-     "largest_trade_down": {
       "name": "Apple Inc",
       "ticker": "AAPL",
-      "value": -3.56072555500464e-06
+      "value": -0.005988084583182826
+     },
+     "largest_drift_up": {
+      "name": "Micron Technology Inc",
+      "ticker": "MU",
+      "value": 0.005031924586746471
+     },
+     "largest_trade_down": {
+      "name": "Copart Inc",
+      "ticker": "CPRT",
+      "value": 1.2434881857023138e-06
      },
      "largest_trade_up": {
-      "name": "MercadoLibre Inc",
-      "ticker": "MELI",
-      "value": -3.792632054331474e-09
+      "name": "Apple Inc",
+      "ticker": "AAPL",
+      "value": 4.684458318283957e-05
      },
      "n_active_trades": 0,
      "n_changes": 106,
@@ -1601,163 +1615,163 @@
      "n_equities": 101,
      "n_exits": 0,
      "n_prev": 105,
-     "portfolio_return": -0.006360126424380774,
-     "scale_factor": 1.006543657048349,
-     "sum_drift": 1.3552527156068805e-17,
-     "sum_trade": 9.812029660993815e-18,
-     "total_market_value_curr": 443708052251.87,
-     "total_market_value_prev": 443628065382.6777
+     "portfolio_return": 0.05659317004306863,
+     "scale_factor": 0.9955634335329903,
+     "sum_drift": 8.155910842522207e-17,
+     "sum_trade": -4.85722573273506e-17,
+     "total_market_value_curr": 466483442340.8,
+     "total_market_value_prev": 443708052251.87
     },
     "top_changes": [
      {
       "asset_class": "equity",
       "classification": "flow_only",
-      "drift": -0.002172887891391556,
-      "name": "NVIDIA Corp",
-      "price_return": -0.039142931237156176,
-      "rel_share_change": -6.220854248395469e-07,
-      "shares_curr": 189321497.0,
-      "shares_prev": 188090813.0,
-      "ticker": "NVDA",
-      "total_change": -0.00217537197579315,
-      "trade": -2.4840844015938668e-06,
-      "w_curr": 0.0636844,
-      "w_prev": 0.06585977197579315
-     },
-     {
-      "asset_class": "equity",
-      "classification": "flow_only",
-      "drift": -0.001354440386884627,
-      "name": "Micron Technology Inc",
-      "price_return": -0.04532945233622421,
-      "rel_share_change": 6.909764849183375e-07,
-      "shares_curr": 24493208.0,
-      "shares_prev": 24333958.0,
-      "ticker": "MU",
-      "total_change": -0.0013556910360656219,
-      "trade": -1.2506491809949338e-06,
-      "w_curr": 0.03317983,
-      "w_prev": 0.03453552103606562
-     },
-     {
-      "asset_class": "equity",
-      "classification": "flow_only",
-      "drift": 0.0012533475892578458,
-      "name": "Meta Platforms Inc",
-      "price_return": 0.034013274818717854,
-      "rel_share_change": 7.339453216292924e-07,
-      "shares_curr": 23359369.0,
-      "shares_prev": 23207490.0,
-      "ticker": "META",
-      "total_change": 0.0012521390746064731,
-      "trade": -1.2085146513726719e-06,
-      "w_curr": 0.03209859,
-      "w_prev": 0.03084645092539353
-     },
-     {
-      "asset_class": "equity",
-      "classification": "flow_only",
-      "drift": -0.0011949178812079991,
-      "name": "Amazon.com Inc",
-      "price_return": -0.031167793488042883,
-      "rel_share_change": -4.798620499846251e-07,
-      "shares_curr": 84733667.0,
-      "shares_prev": 84182844.0,
-      "ticker": "AMZN",
-      "total_change": -0.0011967314358279565,
-      "trade": -1.8135546199574137e-06,
-      "w_curr": 0.04666419999999999,
-      "w_prev": 0.047860931435827946
-     },
-     {
-      "asset_class": "equity",
-      "classification": "flow_only",
-      "drift": 0.0009705379991003099,
+      "drift": -0.005988084583182826,
       "name": "Apple Inc",
-      "price_return": 0.00425107420733406,
-      "rel_share_change": -3.831786715702279e-07,
-      "shares_curr": 114647031.0,
-      "shares_prev": 113901741.0,
+      "price_return": -0.012291445457963235,
+      "rel_share_change": -2.144998884734406e-06,
+      "shares_curr": 114138147.0,
+      "shares_prev": 114647031.0,
       "ticker": "AAPL",
-      "total_change": 0.0009669772735453053,
-      "trade": -3.56072555500464e-06,
-      "w_curr": 0.0918488,
-      "w_prev": 0.09088182272645469
+      "total_change": -0.0059412399999999865,
+      "trade": 4.684458318283957e-05,
+      "w_curr": 0.08590756000000001,
+      "w_prev": 0.0918488
      },
      {
       "asset_class": "equity",
       "classification": "flow_only",
-      "drift": -0.0006056366823132299,
-      "name": "Lam Research Corp",
-      "price_return": -0.056853768275671124,
-      "rel_share_change": 9.30314841607327e-07,
-      "shares_curr": 27137482.0,
-      "shares_prev": 26961033.0,
-      "ticker": "LRCX",
-      "total_change": -0.0006060603575409104,
-      "trade": -4.236752276804562e-07,
-      "w_curr": 0.01131197,
-      "w_prev": 0.01191803035754091
+      "drift": -0.005251756659890625,
+      "name": "Microsoft Corp",
+      "price_return": -0.029413987352713167,
+      "rel_share_change": -2.112034441559274e-06,
+      "shares_curr": 58073656.0,
+      "shares_prev": 58332575.0,
+      "ticker": "MSFT",
+      "total_change": -0.0052194199999999955,
+      "trade": 3.2336659890629116e-05,
+      "w_curr": 0.05929812,
+      "w_prev": 0.06451754
      },
      {
       "asset_class": "equity",
       "classification": "flow_only",
-      "drift": 0.0005975388146779465,
-      "name": "Texas Instruments Inc",
-      "price_return": 0.04545072552945806,
-      "rel_share_change": 3.011318276957553e-07,
-      "shares_curr": 19805688.0,
-      "shares_prev": 19676923.0,
-      "ticker": "TXN",
-      "total_change": 0.00059707965620809,
-      "trade": -4.591584698565576e-07,
-      "w_curr": 0.01205681,
-      "w_prev": 0.01145973034379191
+      "drift": 0.005031924586746471,
+      "name": "Micron Technology Inc",
+      "price_return": 0.2168320003965727,
+      "rel_share_change": -2.4710210704270708e-06,
+      "shares_curr": 24384482.0,
+      "shares_prev": 24493208.0,
+      "ticker": "MU",
+      "total_change": 0.005052760000000003,
+      "trade": 2.0835413253532387e-05,
+      "w_curr": 0.038232590000000004,
+      "w_prev": 0.03317983
      },
      {
       "asset_class": "equity",
       "classification": "flow_only",
-      "drift": 0.0005242560787419625,
-      "name": "Analog Devices Inc",
-      "price_return": 0.06438854064901722,
-      "rel_share_change": 2.0836043108651836e-06,
-      "shares_curr": 10508849.0,
-      "shares_prev": 10440508.0,
-      "ticker": "ADI",
-      "total_change": 0.0005239697791102936,
-      "trade": -2.862996316688182e-07,
-      "w_curr": 0.00788696,
-      "w_prev": 0.0073629902208897065
+      "drift": -0.0027100428375921755,
+      "name": "Walmart Inc",
+      "price_return": -0.03473522423217257,
+      "rel_share_change": -1.5999726467041953e-06,
+      "shares_curr": 105001758.0,
+      "shares_prev": 105469850.0,
+      "ticker": "WMT",
+      "total_change": -0.0026943999999999996,
+      "trade": 1.5642837592175912e-05,
+      "w_curr": 0.02865853,
+      "w_prev": 0.03135293
      },
      {
       "asset_class": "equity",
       "classification": "flow_only",
-      "drift": 0.0005090568628140883,
-      "name": "Space Exploration Technologies Corp",
-      "price_return": 0.012942243450212443,
-      "rel_share_change": -4.601953066396547e-07,
-      "shares_curr": 93034571.0,
-      "shares_prev": 92429785.0,
-      "ticker": "SPCX",
-      "total_change": 0.0005080192138490792,
-      "trade": -1.0376489650090748e-06,
-      "w_curr": 0.02671305,
-      "w_prev": 0.02620503078615092
+      "drift": 0.002620931562719697,
+      "name": "Advanced Micro Devices Inc",
+      "price_return": 0.14209685797785876,
+      "rel_share_change": -3.338194934254801e-06,
+      "shares_curr": 35246393.0,
+      "shares_prev": 35403581.0,
+      "ticker": "AMD",
+      "total_change": 0.0026399900000000018,
+      "trade": 1.9058437280304596e-05,
+      "w_curr": 0.03502758,
+      "w_prev": 0.03238759
      },
      {
       "asset_class": "equity",
       "classification": "flow_only",
-      "drift": -0.0004340403322867191,
+      "drift": 0.0020090406199508165,
+      "name": "Tesla Inc",
+      "price_return": 0.11665054129932284,
+      "rel_share_change": -2.9647408453792323e-06,
+      "shares_curr": 41084783.0,
+      "shares_prev": 41267993.0,
+      "ticker": "TSLA",
+      "total_change": 0.002029390000000006,
+      "trade": 2.0349380049189403e-05,
+      "w_curr": 0.03737457,
+      "w_prev": 0.03534518
+     },
+     {
+      "asset_class": "equity",
+      "classification": "flow_only",
+      "drift": 0.0019120862920430012,
+      "name": "Broadcom Inc",
+      "price_return": 0.1363391146193309,
+      "rel_share_change": 0.0,
+      "shares_curr": 37208135.0,
+      "shares_prev": 37373947.0,
+      "ticker": "AVGO",
+      "total_change": 0.0019270099999999964,
+      "trade": 1.492370795699513e-05,
+      "w_curr": 0.027261179999999996,
+      "w_prev": 0.02533417
+     },
+     {
+      "asset_class": "equity",
+      "classification": "flow_only",
+      "drift": -0.001491981338689552,
+      "name": "Costco Wholesale Corp",
+      "price_return": -0.00855783995558812,
+      "rel_share_change": 3.3179257326043654e-06,
+      "shares_curr": 9575108.0,
+      "shares_prev": 9617746.0,
+      "ticker": "COST",
+      "total_change": -0.0014794700000000036,
+      "trade": 1.2511338689548401e-05,
+      "w_curr": 0.022716889999999997,
+      "w_prev": 0.02419636
+     },
+     {
+      "asset_class": "equity",
+      "classification": "flow_only",
+      "drift": 0.0012127512518856128,
+      "name": "Intel Corp",
+      "price_return": 0.14821835959903917,
+      "rel_share_change": -1.0271651654791825e-06,
+      "shares_curr": 113449435.0,
+      "shares_prev": 113955121.0,
+      "ticker": "INTC",
+      "total_change": 0.0012210600000000012,
+      "trade": 8.30874811438842e-06,
+      "w_curr": 0.01520613,
+      "w_prev": 0.013985069999999999
+     },
+     {
+      "asset_class": "equity",
+      "classification": "flow_only",
+      "drift": 0.001124114024386752,
       "name": "Alphabet Inc Class A",
-      "price_return": -0.021335549950881938,
-      "rel_share_change": -4.161838300653642e-07,
-      "shares_curr": 46097018.0,
-      "shares_prev": 45797355.0,
+      "price_return": 0.09846772737912635,
+      "rel_share_change": -1.2096901537139715e-06,
+      "shares_curr": 45892450.0,
+      "shares_prev": 46097018.0,
       "ticker": "GOOGL",
-      "total_change": -0.0004351408639751246,
-      "trade": -1.100531688405515e-06,
-      "w_curr": 0.028364030000000002,
-      "w_prev": 0.028799170863975126
+      "total_change": 0.0011402299999999956,
+      "trade": 1.6115975613243544e-05,
+      "w_curr": 0.029504259999999997,
+      "w_prev": 0.028364030000000002
      }
     ]
    },
@@ -1766,717 +1780,717 @@
      "is_adr": false,
      "name": "Apple Inc",
      "ticker": "AAPL",
-     "weight_eq": 0.09196013337467271,
-     "weight_fund": 0.0918488
-    },
-    {
-     "is_adr": false,
-     "name": "Microsoft Corp",
-     "ticker": "MSFT",
-     "weight_eq": 0.06459574412954532,
-     "weight_fund": 0.06451754
+     "weight_eq": 0.08595757355459702,
+     "weight_fund": 0.08590756000000001
     },
     {
      "is_adr": false,
      "name": "NVIDIA Corp",
      "ticker": "NVDA",
-     "weight_eq": 0.06376159424930981,
-     "weight_fund": 0.0636844
+     "weight_eq": 0.06332352415929683,
+     "weight_fund": 0.06328668
+    },
+    {
+     "is_adr": false,
+     "name": "Microsoft Corp",
+     "ticker": "MSFT",
+     "weight_eq": 0.059332642104482074,
+     "weight_fund": 0.05929812
     },
     {
      "is_adr": false,
      "name": "Amazon.com Inc",
      "ticker": "AMZN",
-     "weight_eq": 0.04672076342665774,
-     "weight_fund": 0.046664199999999996
-    },
-    {
-     "is_adr": false,
-     "name": "Tesla Inc",
-     "ticker": "TSLA",
-     "weight_eq": 0.035388023218069414,
-     "weight_fund": 0.03534518
+     "weight_eq": 0.04748226708227915,
+     "weight_fund": 0.04745464
     },
     {
      "is_adr": false,
      "name": "Micron Technology Inc",
      "ticker": "MU",
-     "weight_eq": 0.03322004851613703,
-     "weight_fund": 0.03317983
+     "weight_eq": 0.0382548482008772,
+     "weight_fund": 0.038232590000000004
+    },
+    {
+     "is_adr": false,
+     "name": "Tesla Inc",
+     "ticker": "TSLA",
+     "weight_eq": 0.0373963286798791,
+     "weight_fund": 0.03737457
     },
     {
      "is_adr": false,
      "name": "Advanced Micro Devices Inc",
      "ticker": "AMD",
-     "weight_eq": 0.032426848212325214,
-     "weight_fund": 0.03238759
+     "weight_eq": 0.035047972312210136,
+     "weight_fund": 0.03502758
     },
     {
      "is_adr": false,
      "name": "Meta Platforms Inc",
      "ticker": "META",
-     "weight_eq": 0.03213749790458814,
-     "weight_fund": 0.032098589999999996
-    },
-    {
-     "is_adr": false,
-     "name": "Walmart Inc",
-     "ticker": "WMT",
-     "weight_eq": 0.03139093406214101,
-     "weight_fund": 0.03135293
+     "weight_eq": 0.032314311759153946,
+     "weight_fund": 0.03229551
     },
     {
      "is_adr": false,
      "name": "Alphabet Inc Class A",
      "ticker": "GOOGL",
-     "weight_eq": 0.02839841110437173,
-     "weight_fund": 0.02836403
+     "weight_eq": 0.029521436752760224,
+     "weight_fund": 0.02950426
     },
     {
      "is_adr": false,
-     "name": "Space Exploration Technologies Corp",
-     "ticker": "SPCX",
-     "weight_eq": 0.026745429889604447,
-     "weight_fund": 0.02671305
+     "name": "Walmart Inc",
+     "ticker": "WMT",
+     "weight_eq": 0.02867521438673878,
+     "weight_fund": 0.02865853
     },
     {
      "is_adr": false,
      "name": "Alphabet Inc Class C",
      "ticker": "GOOG",
-     "weight_eq": 0.026540521813544004,
-     "weight_fund": 0.02650839
+     "weight_eq": 0.027493026542563522,
+     "weight_fund": 0.02747703
+    },
+    {
+     "is_adr": false,
+     "name": "Space Exploration Technologies Corp",
+     "ticker": "SPCX",
+     "weight_eq": 0.027310300225082962,
+     "weight_fund": 0.02729441
     },
     {
      "is_adr": false,
      "name": "Broadcom Inc",
      "ticker": "AVGO",
-     "weight_eq": 0.02536487849745051,
-     "weight_fund": 0.02533417
+     "weight_eq": 0.027277050879283598,
+     "weight_fund": 0.02726118
     },
     {
      "is_adr": false,
      "name": "Costco Wholesale Corp",
      "ticker": "COST",
-     "weight_eq": 0.024225689315283332,
-     "weight_fund": 0.02419636
+     "weight_eq": 0.022730115290280493,
+     "weight_fund": 0.02271689
     },
     {
      "is_adr": false,
      "name": "Palantir Technologies Inc",
      "ticker": "PLTR",
-     "weight_eq": 0.018412761778302138,
-     "weight_fund": 0.018390470000000003
+     "weight_eq": 0.01923266033108704,
+     "weight_fund": 0.01922147
     },
     {
      "is_adr": false,
      "name": "Cisco Systems Inc",
      "ticker": "CSCO",
-     "weight_eq": 0.018163730283342134,
-     "weight_fund": 0.01814174
-    },
-    {
-     "is_adr": false,
-     "name": "Palo Alto Networks Inc",
-     "ticker": "PANW",
-     "weight_eq": 0.014199681127951176,
-     "weight_fund": 0.01418249
+     "weight_eq": 0.018555366254301403,
+     "weight_fund": 0.01854457
     },
     {
      "is_adr": false,
      "name": "Intel Corp",
      "ticker": "INTC",
-     "weight_eq": 0.01400202182776622,
-     "weight_fund": 0.013985069999999999
+     "weight_eq": 0.015214982685525746,
+     "weight_fund": 0.01520613
     },
     {
      "is_adr": false,
-     "name": "Amgen Inc",
-     "ticker": "AMGN",
-     "weight_eq": 0.012476815305986497,
-     "weight_fund": 0.012461709999999999
-    },
-    {
-     "is_adr": false,
-     "name": "Netflix Inc",
-     "ticker": "NFLX",
-     "weight_eq": 0.012102191760498683,
-     "weight_fund": 0.01208754
+     "name": "Palo Alto Networks Inc",
+     "ticker": "PANW",
+     "weight_eq": 0.015002108826999903,
+     "weight_fund": 0.01499338
     },
     {
      "is_adr": false,
      "name": "Applied Materials Inc",
      "ticker": "AMAT",
-     "weight_eq": 0.01210158102109481,
-     "weight_fund": 0.012086930000000001
+     "weight_eq": 0.012716448938650463,
+     "weight_fund": 0.01270905
     },
     {
      "is_adr": false,
      "name": "Texas Instruments Inc",
      "ticker": "TXN",
-     "weight_eq": 0.012071424511513352,
-     "weight_fund": 0.01205681
-    },
-    {
-     "is_adr": false,
-     "name": "Linde PLC",
-     "ticker": "LIN",
-     "weight_eq": 0.011830903319722086,
-     "weight_fund": 0.01181658
+     "weight_eq": 0.012473547608940786,
+     "weight_fund": 0.01246629
     },
     {
      "is_adr": false,
      "name": "Lam Research Corp",
      "ticker": "LRCX",
-     "weight_eq": 0.011325681663018967,
-     "weight_fund": 0.01131197
+     "weight_eq": 0.01200086258188464,
+     "weight_fund": 0.011993879999999998
     },
     {
      "is_adr": false,
-     "name": "Gilead Sciences Inc",
-     "ticker": "GILD",
-     "weight_eq": 0.010721139762275993,
-     "weight_fund": 0.01070816
+     "name": "Netflix Inc",
+     "ticker": "NFLX",
+     "weight_eq": 0.011764034785999886,
+     "weight_fund": 0.011757189999999999
+    },
+    {
+     "is_adr": false,
+     "name": "Amgen Inc",
+     "ticker": "AMGN",
+     "weight_eq": 0.011743152635929689,
+     "weight_fund": 0.01173632
+    },
+    {
+     "is_adr": false,
+     "name": "Linde PLC",
+     "ticker": "LIN",
+     "weight_eq": 0.011178514106647813,
+     "weight_fund": 0.011172010000000001
     },
     {
      "is_adr": false,
      "name": "Crowdstrike Holdings Inc",
      "ticker": "CRWD",
-     "weight_eq": 0.010484333067514846,
-     "weight_fund": 0.010471639999999999
+     "weight_eq": 0.011044666228598447,
+     "weight_fund": 0.01103824
     },
     {
      "is_adr": false,
-     "name": "PepsiCo Inc",
-     "ticker": "PEP",
-     "weight_eq": 0.009610555210877152,
-     "weight_fund": 0.00959892
-    },
-    {
-     "is_adr": false,
-     "name": "T-Mobile US Inc",
-     "ticker": "TMUS",
-     "weight_eq": 0.008785666542913509,
-     "weight_fund": 0.00877503
-    },
-    {
-     "is_adr": false,
-     "name": "QUALCOMM Inc",
-     "ticker": "QCOM",
-     "weight_eq": 0.008665681280355688,
-     "weight_fund": 0.00865519
+     "name": "Gilead Sciences Inc",
+     "ticker": "GILD",
+     "weight_eq": 0.0100099742033905,
+     "weight_fund": 0.01000415
     },
     {
      "is_adr": false,
      "name": "KLA Corp",
      "ticker": "KLAC",
-     "weight_eq": 0.008592512697347296,
-     "weight_fund": 0.008582109999999999
+     "weight_eq": 0.009234863212811743,
+     "weight_fund": 0.00922949
+    },
+    {
+     "is_adr": false,
+     "name": "PepsiCo Inc",
+     "ticker": "PEP",
+     "weight_eq": 0.008928084716811628,
+     "weight_fund": 0.00892289
+    },
+    {
+     "is_adr": false,
+     "name": "T-Mobile US Inc",
+     "ticker": "TMUS",
+     "weight_eq": 0.008516735377311934,
+     "weight_fund": 0.00851178
+    },
+    {
+     "is_adr": false,
+     "name": "QUALCOMM Inc",
+     "ticker": "QCOM",
+     "weight_eq": 0.008298948660288503,
+     "weight_fund": 0.00829412
     },
     {
      "is_adr": false,
      "name": "Analog Devices Inc",
      "ticker": "ADI",
-     "weight_eq": 0.007896520079965212,
-     "weight_fund": 0.00788696
+     "weight_eq": 0.00828291933378517,
+     "weight_fund": 0.0082781
     },
     {
      "is_adr": false,
      "name": "Shopify Inc",
      "ticker": "SHOP",
-     "weight_eq": 0.007887409049513974,
-     "weight_fund": 0.00787786
+     "weight_eq": 0.007883186753380586,
+     "weight_fund": 0.0078786
     },
     {
      "is_adr": false,
      "name": "Intuitive Surgical Inc",
      "ticker": "ISRG",
-     "weight_eq": 0.0073828682170643525,
-     "weight_fund": 0.00737393
-    },
-    {
-     "is_adr": false,
-     "name": "Vertex Pharmaceuticals Inc",
-     "ticker": "VRTX",
-     "weight_eq": 0.006994988622876057,
-     "weight_fund": 0.00698652
-    },
-    {
-     "is_adr": false,
-     "name": "Automatic Data Processing Inc",
-     "ticker": "ADP",
-     "weight_eq": 0.00615539214861256,
-     "weight_fund": 0.006147939999999999
-    },
-    {
-     "is_adr": false,
-     "name": "Starbucks Corp",
-     "ticker": "SBUX",
-     "weight_eq": 0.0060439171892234765,
-     "weight_fund": 0.0060366
-    },
-    {
-     "is_adr": true,
-     "name": "ASML Holding NV",
-     "ticker": "ASML",
-     "weight_eq": 0.0059936963884065515,
-     "weight_fund": 0.005986439999999999
-    },
-    {
-     "is_adr": false,
-     "name": "AppLovin Corp",
-     "ticker": "APP",
-     "weight_eq": 0.005644003025142449,
-     "weight_fund": 0.00563717
+     "weight_eq": 0.0068123737115203115,
+     "weight_fund": 0.00680841
     },
     {
      "is_adr": false,
      "name": "Marvell Technology Inc",
      "ticker": "MRVL",
-     "weight_eq": 0.00561685015197349,
-     "weight_fund": 0.00561005
-    },
-    {
-     "is_adr": false,
-     "name": "Booking Holdings Inc",
-     "ticker": "BKNG",
-     "weight_eq": 0.005495353059088046,
-     "weight_fund": 0.0054887
-    },
-    {
-     "is_adr": false,
-     "name": "Marriott International Inc/MD",
-     "ticker": "MAR",
-     "weight_eq": 0.005313352716733568,
-     "weight_fund": 0.0053069200000000006
+     "weight_eq": 0.006239060134748801,
+     "weight_fund": 0.006235429999999999
     },
     {
      "is_adr": false,
      "name": "Seagate Technology Holdings PLC",
      "ticker": "STX",
-     "weight_eq": 0.0052371905094340575,
-     "weight_fund": 0.00523085
+     "weight_eq": 0.0062295746156943955,
+     "weight_fund": 0.00622595
     },
     {
      "is_adr": false,
-     "name": "Regeneron Pharmaceuticals Inc",
-     "ticker": "REGN",
-     "weight_eq": 0.004862837291223365,
-     "weight_fund": 0.00485695
+     "name": "Vertex Pharmaceuticals Inc",
+     "ticker": "VRTX",
+     "weight_eq": 0.006099138722874517,
+     "weight_fund": 0.00609559
     },
     {
      "is_adr": false,
-     "name": "Fortinet Inc",
-     "ticker": "FTNT",
-     "weight_eq": 0.0048443048545582686,
-     "weight_fund": 0.00483844
+     "name": "AppLovin Corp",
+     "ticker": "APP",
+     "weight_eq": 0.006030418738839006,
+     "weight_fund": 0.00602691
+    },
+    {
+     "is_adr": true,
+     "name": "ASML Holding NV",
+     "ticker": "ASML",
+     "weight_eq": 0.005800234808621048,
+     "weight_fund": 0.00579686
+    },
+    {
+     "is_adr": false,
+     "name": "Starbucks Corp",
+     "ticker": "SBUX",
+     "weight_eq": 0.00577803189007492,
+     "weight_fund": 0.005774669999999999
+    },
+    {
+     "is_adr": false,
+     "name": "Automatic Data Processing Inc",
+     "ticker": "ADP",
+     "weight_eq": 0.005746383475761538,
+     "weight_fund": 0.0057430400000000005
     },
     {
      "is_adr": false,
      "name": "Western Digital Corp",
      "ticker": "WDC",
-     "weight_eq": 0.004805537920594326,
-     "weight_fund": 0.00479972
+     "weight_eq": 0.0056292153026316835,
+     "weight_fund": 0.00562594
     },
     {
      "is_adr": false,
-     "name": "CSX Corp",
-     "ticker": "CSX",
-     "weight_eq": 0.004636413166328078,
-     "weight_fund": 0.0046308
+     "name": "Booking Holdings Inc",
+     "ticker": "BKNG",
+     "weight_eq": 0.005245452013799709,
+     "weight_fund": 0.0052424
     },
     {
      "is_adr": false,
-     "name": "Adobe Inc",
-     "ticker": "ADBE",
-     "weight_eq": 0.004527701552438491,
-     "weight_fund": 0.00452222
-    },
-    {
-     "is_adr": false,
-     "name": "Cintas Corp",
-     "ticker": "CTAS",
-     "weight_eq": 0.004466847878721331,
-     "weight_fund": 0.00446144
-    },
-    {
-     "is_adr": false,
-     "name": "Comcast Corp",
-     "ticker": "CMCSA",
-     "weight_eq": 0.0044549534785278495,
-     "weight_fund": 0.00444956
-    },
-    {
-     "is_adr": false,
-     "name": "Moderna Inc",
-     "ticker": "MRNA",
-     "weight_eq": 0.004313241912586311,
-     "weight_fund": 0.00430802
-    },
-    {
-     "is_adr": false,
-     "name": "Mondelez International Inc",
-     "ticker": "MDLZ",
-     "weight_eq": 0.004233975947660554,
-     "weight_fund": 0.00422885
+     "name": "Marriott International Inc/MD",
+     "ticker": "MAR",
+     "weight_eq": 0.005171879206197333,
+     "weight_fund": 0.00516887
     },
     {
      "is_adr": false,
      "name": "Sandisk Corp",
      "ticker": "SNDK",
-     "weight_eq": 0.004218166808009453,
-     "weight_fund": 0.00421306
+     "weight_eq": 0.005090892084650534,
+     "weight_fund": 0.005087930000000001
+    },
+    {
+     "is_adr": false,
+     "name": "Fortinet Inc",
+     "ticker": "FTNT",
+     "weight_eq": 0.00494277590473241,
+     "weight_fund": 0.0049399
+    },
+    {
+     "is_adr": false,
+     "name": "Regeneron Pharmaceuticals Inc",
+     "ticker": "REGN",
+     "weight_eq": 0.004583216698804032,
+     "weight_fund": 0.00458055
+    },
+    {
+     "is_adr": false,
+     "name": "CSX Corp",
+     "ticker": "CSX",
+     "weight_eq": 0.004475534044728584,
+     "weight_fund": 0.00447293
+    },
+    {
+     "is_adr": false,
+     "name": "Moderna Inc",
+     "ticker": "MRNA",
+     "weight_eq": 0.0044091053938823755,
+     "weight_fund": 0.00440654
     },
     {
      "is_adr": false,
      "name": "Constellation Energy Corp",
      "ticker": "CEG",
-     "weight_eq": 0.004085566272519151,
-     "weight_fund": 0.00408062
+     "weight_eq": 0.004164403016250976,
+     "weight_fund": 0.00416198
     },
     {
      "is_adr": false,
-     "name": "Monster Beverage Corp",
-     "ticker": "MNST",
-     "weight_eq": 0.004076445229946539,
-     "weight_fund": 0.0040715099999999995
+     "name": "Cintas Corp",
+     "ticker": "CTAS",
+     "weight_eq": 0.0041626820149035515,
+     "weight_fund": 0.00416026
+    },
+    {
+     "is_adr": false,
+     "name": "Comcast Corp",
+     "ticker": "CMCSA",
+     "weight_eq": 0.0041539569383049835,
+     "weight_fund": 0.0041515400000000004
+    },
+    {
+     "is_adr": false,
+     "name": "Adobe Inc",
+     "ticker": "ADBE",
+     "weight_eq": 0.004106729459468697,
+     "weight_fund": 0.004104340000000001
     },
     {
      "is_adr": false,
      "name": "Cadence Design Systems Inc",
      "ticker": "CDNS",
-     "weight_eq": 0.003972939919171944,
-     "weight_fund": 0.00396813
+     "weight_eq": 0.0039798656450269025,
+     "weight_fund": 0.00397755
     },
     {
      "is_adr": false,
-     "name": "O'Reilly Automotive Inc",
-     "ticker": "ORLY",
-     "weight_eq": 0.003826552692548287,
-     "weight_fund": 0.00382192
+     "name": "Mondelez International Inc",
+     "ticker": "MDLZ",
+     "weight_eq": 0.003930276792248802,
+     "weight_fund": 0.00392799
     },
     {
      "is_adr": false,
      "name": "Synopsys Inc",
      "ticker": "SNPS",
-     "weight_eq": 0.0037977978799593306,
-     "weight_fund": 0.0037932
+     "weight_eq": 0.003867820452652171,
+     "weight_fund": 0.00386557
+    },
+    {
+     "is_adr": false,
+     "name": "Monster Beverage Corp",
+     "ticker": "MNST",
+     "weight_eq": 0.0038453173594524236,
+     "weight_fund": 0.00384308
     },
     {
      "is_adr": false,
      "name": "MercadoLibre Inc",
      "ticker": "MELI",
-     "weight_eq": 0.0036393860955643165,
-     "weight_fund": 0.00363498
-    },
-    {
-     "is_adr": false,
-     "name": "Intuit Inc",
-     "ticker": "INTU",
-     "weight_eq": 0.0036361421682388215,
-     "weight_fund": 0.00363174
-    },
-    {
-     "is_adr": false,
-     "name": "Airbnb Inc",
-     "ticker": "ABNB",
-     "weight_eq": 0.0035332175605039752,
-     "weight_fund": 0.00352894
-    },
-    {
-     "is_adr": false,
-     "name": "Ross Stores Inc",
-     "ticker": "ROST",
-     "weight_eq": 0.003503641753962269,
-     "weight_fund": 0.0034993999999999997
-    },
-    {
-     "is_adr": false,
-     "name": "Honeywell International Inc",
-     "ticker": "HON",
-     "weight_eq": 0.003501058626647523,
-     "weight_fund": 0.00349682
+     "weight_eq": 0.003640598245683268,
+     "weight_fund": 0.00363848
     },
     {
      "is_adr": true,
      "name": "ARM Holdings PLC",
      "ticker": "ARM",
-     "weight_eq": 0.0034458818257499806,
-     "weight_fund": 0.00344171
+     "weight_eq": 0.003624078633912355,
+     "weight_fund": 0.00362197
+    },
+    {
+     "is_adr": false,
+     "name": "Airbnb Inc",
+     "ticker": "ABNB",
+     "weight_eq": 0.003584555637852328,
+     "weight_fund": 0.00358247
+    },
+    {
+     "is_adr": false,
+     "name": "O'Reilly Automotive Inc",
+     "ticker": "ORLY",
+     "weight_eq": 0.003470189094822932,
+     "weight_fund": 0.00346817
+    },
+    {
+     "is_adr": false,
+     "name": "Intuit Inc",
+     "ticker": "INTU",
+     "weight_eq": 0.0034665970048012736,
+     "weight_fund": 0.00346458
+    },
+    {
+     "is_adr": false,
+     "name": "Honeywell International Inc",
+     "ticker": "HON",
+     "weight_eq": 0.0034420427181351197,
+     "weight_fund": 0.0034400399999999997
     },
     {
      "is_adr": false,
      "name": "American Electric Power Co Inc",
      "ticker": "AEP",
-     "weight_eq": 0.0034234246375058892,
-     "weight_fund": 0.0034192800000000002
-    },
-    {
-     "is_adr": false,
-     "name": "DoorDash Inc",
-     "ticker": "DASH",
-     "weight_eq": 0.0033301717390192783,
-     "weight_fund": 0.00332614
-    },
-    {
-     "is_adr": false,
-     "name": "NXP Semiconductors NV",
-     "ticker": "NXPI",
-     "weight_eq": 0.0029972486790582754,
-     "weight_fund": 0.0029936200000000002
-    },
-    {
-     "is_adr": false,
-     "name": "Fastenal Co",
-     "ticker": "FAST",
-     "weight_eq": 0.0029713473210611885,
-     "weight_fund": 0.00296775
+     "weight_eq": 0.003249660782629765,
+     "weight_fund": 0.0032477699999999997
     },
     {
      "is_adr": false,
      "name": "Monolithic Power Systems Inc",
      "ticker": "MPWR",
-     "weight_eq": 0.0028720170648999623,
-     "weight_fund": 0.00286854
-    },
-    {
-     "is_adr": true,
-     "name": "PDD Holdings Inc",
-     "ticker": "PDD",
-     "weight_eq": 0.0028565383252542355,
-     "weight_fund": 0.00285308
+     "weight_eq": 0.003244117557359574,
+     "weight_fund": 0.00324223
     },
     {
      "is_adr": false,
-     "name": "PACCAR Inc",
-     "ticker": "PCAR",
-     "weight_eq": 0.0027886060817249618,
-     "weight_fund": 0.00278523
+     "name": "DoorDash Inc",
+     "ticker": "DASH",
+     "weight_eq": 0.0032039842061705186,
+     "weight_fund": 0.00320212
     },
     {
      "is_adr": false,
-     "name": "IDEXX Laboratories Inc",
-     "ticker": "IDXX",
-     "weight_eq": 0.0027341000929595434,
-     "weight_fund": 0.0027307900000000003
+     "name": "Ross Stores Inc",
+     "ticker": "ROST",
+     "weight_eq": 0.0031602487591380164,
+     "weight_fund": 0.00315841
+    },
+    {
+     "is_adr": false,
+     "name": "NXP Semiconductors NV",
+     "ticker": "NXPI",
+     "weight_eq": 0.003155445964680089,
+     "weight_fund": 0.00315361
     },
     {
      "is_adr": false,
      "name": "Datadog Inc",
      "ticker": "DDOG",
-     "weight_eq": 0.00259203810276988,
-     "weight_fund": 0.0025889
+     "weight_eq": 0.0028666079071446933,
+     "weight_fund": 0.0028649400000000003
     },
     {
      "is_adr": false,
-     "name": "Coca-Cola Europacific Partners PLC",
-     "ticker": "CCEP",
-     "weight_eq": 0.0025439298595630773,
-     "weight_fund": 0.00254085
+     "name": "Fastenal Co",
+     "ticker": "FAST",
+     "weight_eq": 0.002841873515686367,
+     "weight_fund": 0.00284022
+    },
+    {
+     "is_adr": true,
+     "name": "PDD Holdings Inc",
+     "ticker": "PDD",
+     "weight_eq": 0.0027428959265659125,
+     "weight_fund": 0.0027413
     },
     {
      "is_adr": false,
-     "name": "Autodesk Inc",
-     "ticker": "ADSK",
-     "weight_eq": 0.002522453859213734,
-     "weight_fund": 0.0025193999999999998
+     "name": "PACCAR Inc",
+     "ticker": "PCAR",
+     "weight_eq": 0.0027052640308236945,
+     "weight_fund": 0.0027036900000000003
     },
     {
      "is_adr": false,
-     "name": "Xcel Energy Inc",
-     "ticker": "XEL",
-     "weight_eq": 0.0024785607191057995,
-     "weight_fund": 0.00247556
-    },
-    {
-     "is_adr": false,
-     "name": "Diamondback Energy Inc",
-     "ticker": "FANG",
-     "weight_eq": 0.0024670768158886916,
-     "weight_fund": 0.00246409
+     "name": "IDEXX Laboratories Inc",
+     "ticker": "IDXX",
+     "weight_eq": 0.002589196498090449,
+     "weight_fund": 0.00258769
     },
     {
      "is_adr": false,
      "name": "Honeywell Aerospace Inc",
      "ticker": "HONA",
-     "weight_eq": 0.002451818342913215,
-     "weight_fund": 0.00244885
+     "weight_eq": 0.002509159929613446,
+     "weight_fund": 0.0025077
     },
     {
      "is_adr": false,
-     "name": "PayPal Holdings Inc",
-     "ticker": "PYPL",
-     "weight_eq": 0.0024186381726765144,
-     "weight_fund": 0.00241571
-    },
-    {
-     "is_adr": false,
-     "name": "Keurig Dr Pepper Inc",
-     "ticker": "KDP",
-     "weight_eq": 0.0023713108749369594,
-     "weight_fund": 0.00236844
-    },
-    {
-     "is_adr": false,
-     "name": "Exelon Corp",
-     "ticker": "EXC",
-     "weight_eq": 0.0023479926442546194,
-     "weight_fund": 0.00234515
-    },
-    {
-     "is_adr": false,
-     "name": "Roper Technologies Inc",
-     "ticker": "ROP",
-     "weight_eq": 0.0023366889592222615,
-     "weight_fund": 0.00233386
-    },
-    {
-     "is_adr": false,
-     "name": "Baker Hughes Co",
-     "ticker": "BKR",
-     "weight_eq": 0.0022506347760042652,
-     "weight_fund": 0.00224791
-    },
-    {
-     "is_adr": false,
-     "name": "Ferrovial NV",
-     "ticker": "FER",
-     "weight_eq": 0.0021411221924046786,
-     "weight_fund": 0.00213853
+     "name": "Diamondback Energy Inc",
+     "ticker": "FANG",
+     "weight_eq": 0.002421498924934484,
+     "weight_fund": 0.00242009
     },
     {
      "is_adr": false,
      "name": "Lumentum Holdings Inc",
      "ticker": "LITE",
-     "weight_eq": 0.002090641076432004,
-     "weight_fund": 0.00208811
+     "weight_eq": 0.0024102623870672912,
+     "weight_fund": 0.00240886
+    },
+    {
+     "is_adr": false,
+     "name": "Autodesk Inc",
+     "ticker": "ADSK",
+     "weight_eq": 0.0023965243937532615,
+     "weight_fund": 0.00239513
+    },
+    {
+     "is_adr": false,
+     "name": "Coca-Cola Europacific Partners PLC",
+     "ticker": "CCEP",
+     "weight_eq": 0.0023671973300945417,
+     "weight_fund": 0.00236582
+    },
+    {
+     "is_adr": false,
+     "name": "PayPal Holdings Inc",
+     "ticker": "PYPL",
+     "weight_eq": 0.0023622044250226552,
+     "weight_fund": 0.00236083
+    },
+    {
+     "is_adr": false,
+     "name": "Xcel Energy Inc",
+     "ticker": "XEL",
+     "weight_eq": 0.0023460350170143,
+     "weight_fund": 0.00234467
+    },
+    {
+     "is_adr": false,
+     "name": "Baker Hughes Co",
+     "ticker": "BKR",
+     "weight_eq": 0.0022759642470374965,
+     "weight_fund": 0.00227464
+    },
+    {
+     "is_adr": false,
+     "name": "Roper Technologies Inc",
+     "ticker": "ROP",
+     "weight_eq": 0.0022109063937761544,
+     "weight_fund": 0.00220962
+    },
+    {
+     "is_adr": false,
+     "name": "Exelon Corp",
+     "ticker": "EXC",
+     "weight_eq": 0.0021874927707937588,
+     "weight_fund": 0.00218622
+    },
+    {
+     "is_adr": false,
+     "name": "Keurig Dr Pepper Inc",
+     "ticker": "KDP",
+     "weight_eq": 0.0021674010806447624,
+     "weight_fund": 0.00216614
+    },
+    {
+     "is_adr": false,
+     "name": "Ferrovial NV",
+     "ticker": "FER",
+     "weight_eq": 0.0021106180420015584,
+     "weight_fund": 0.00210939
     },
     {
      "is_adr": false,
      "name": "Take-Two Interactive Software Inc",
      "ticker": "TTWO",
-     "weight_eq": 0.002078986967151521,
-     "weight_fund": 0.00207647
+     "weight_eq": 0.002084472829671216,
+     "weight_fund": 0.00208326
     },
     {
      "is_adr": false,
      "name": "Paychex Inc",
      "ticker": "PAYX",
-     "weight_eq": 0.0020612454880750476,
-     "weight_fund": 0.00205875
+     "weight_eq": 0.0018824752994282192,
+     "weight_fund": 0.00188138
     },
     {
      "is_adr": false,
      "name": "Thomson Reuters Corp",
      "ticker": "TRI",
-     "weight_eq": 0.0020271942632787234,
-     "weight_fund": 0.0020247399999999997
-    },
-    {
-     "is_adr": false,
-     "name": "GE HealthCare Technologies Inc",
-     "ticker": "GEHC",
-     "weight_eq": 0.0018409187450971268,
-     "weight_fund": 0.00183869
-    },
-    {
-     "is_adr": false,
-     "name": "Old Dominion Freight Line Inc",
-     "ticker": "ODFL",
-     "weight_eq": 0.001771034137899731,
-     "weight_fund": 0.00176889
-    },
-    {
-     "is_adr": false,
-     "name": "Workday Inc",
-     "ticker": "WDAY",
-     "weight_eq": 0.0017297341372279175,
-     "weight_fund": 0.00172764
-    },
-    {
-     "is_adr": false,
-     "name": "Teradyne Inc",
-     "ticker": "TER",
-     "weight_eq": 0.0016230850203415768,
-     "weight_fund": 0.00162112
+     "weight_eq": 0.0018549092604040734,
+     "weight_fund": 0.0018538299999999999
     },
     {
      "is_adr": false,
      "name": "Astera Labs Inc",
      "ticker": "ALAB",
-     "weight_eq": 0.001614895105056839,
-     "weight_fund": 0.00161294
+     "weight_eq": 0.0018179577605433944,
+     "weight_fund": 0.0018169
     },
     {
      "is_adr": false,
-     "name": "Dexcom Inc",
-     "ticker": "DXCM",
-     "weight_eq": 0.0015655653830422877,
-     "weight_fund": 0.00156367
+     "name": "Teradyne Inc",
+     "ticker": "TER",
+     "weight_eq": 0.0018009578693266891,
+     "weight_fund": 0.00179991
+    },
+    {
+     "is_adr": false,
+     "name": "Old Dominion Freight Line Inc",
+     "ticker": "ODFL",
+     "weight_eq": 0.0017570223058584406,
+     "weight_fund": 0.001756
+    },
+    {
+     "is_adr": false,
+     "name": "GE HealthCare Technologies Inc",
+     "ticker": "GEHC",
+     "weight_eq": 0.0017516791970239964,
+     "weight_fund": 0.00175066
     },
     {
      "is_adr": false,
      "name": "Microchip Technology Inc",
      "ticker": "MCHP",
-     "weight_eq": 0.0015428879281279464,
-     "weight_fund": 0.00154102
-    },
-    {
-     "is_adr": false,
-     "name": "Copart Inc",
-     "ticker": "CPRT",
-     "weight_eq": 0.001501487806242383,
-     "weight_fund": 0.0014996699999999998
-    },
-    {
-     "is_adr": false,
-     "name": "Strategy Inc",
-     "ticker": "MSTR",
-     "weight_eq": 0.0014257160716764966,
-     "weight_fund": 0.00142399
+     "weight_eq": 0.0016309489513378463,
+     "weight_fund": 0.0016300000000000002
     },
     {
      "is_adr": false,
      "name": "Rocket Lab Corp",
      "ticker": "RKLB",
-     "weight_eq": 0.0013762862284481953,
-     "weight_fund": 0.00137462
+     "weight_eq": 0.001612688326575935,
+     "weight_fund": 0.0016117500000000001
+    },
+    {
+     "is_adr": false,
+     "name": "Workday Inc",
+     "ticker": "WDAY",
+     "weight_eq": 0.0015717445038221037,
+     "weight_fund": 0.00157083
+    },
+    {
+     "is_adr": false,
+     "name": "Dexcom Inc",
+     "ticker": "DXCM",
+     "weight_eq": 0.001481952259102436,
+     "weight_fund": 0.00148109
+    },
+    {
+     "is_adr": false,
+     "name": "Strategy Inc",
+     "ticker": "MSTR",
+     "weight_eq": 0.0014415587565469092,
+     "weight_fund": 0.0014407200000000002
     },
     {
      "is_adr": false,
      "name": "Axon Enterprise Inc",
      "ticker": "AXON",
-     "weight_eq": 0.0013629300585339655,
-     "weight_fund": 0.00136128
+     "weight_eq": 0.001322119261871327,
+     "weight_fund": 0.00132135
     },
     {
      "is_adr": false,
-     "name": "Alnylam Pharmaceuticals Inc",
-     "ticker": "ALNY",
-     "weight_eq": 0.0010780051084446406,
-     "weight_fund": 0.0010767
+     "name": "Copart Inc",
+     "ticker": "CPRT",
+     "weight_eq": 0.0012958039505706,
+     "weight_fund": 0.00129505
     },
     {
      "is_adr": false,
      "name": "Nebius Group NV",
      "ticker": "NBIS",
-     "weight_eq": 0.0009910798706670204,
-     "weight_fund": 0.00098988
+     "weight_eq": 0.0011446960299380591,
+     "weight_fund": 0.00114403
     },
     {
      "is_adr": false,
      "name": "CoreWeave Inc",
      "ticker": "CRWV",
-     "weight_eq": 0.0009552364761445739,
-     "weight_fund": 0.00095408
+     "weight_eq": 0.0010846711050357541,
+     "weight_fund": 0.00108404
+    },
+    {
+     "is_adr": false,
+     "name": "Alnylam Pharmaceuticals Inc",
+     "ticker": "ALNY",
+     "weight_eq": 0.001019713309992286,
+     "weight_fund": 0.00101912
     }
    ],
    "equity_count": 101,
    "etf": "QQQ",
    "fund": {
-    "nav": 633.913926,
-    "prev_shares_outstanding": 695400000.0,
-    "shares_outstanding": 699950000.0,
-    "total_net_assets": 443708052251.87
+    "nav": 669.84986,
+    "prev_shares_outstanding": 699950000.0,
+    "shares_outstanding": 696400000.0,
+    "total_net_assets": 466483442340.8
    },
    "index_id": "QQQ",
    "next_events": [
@@ -2487,8 +2501,8 @@
      "kind": "annual_reconstitution",
      "notes": "Annual reconstitution and rebalance: company-level (24%/20%, 4.5%/48%/40%) then security-level (15%/14%, top-5 40%/38.5%) constraints; announced after the close on the sixth trading day prior to the effective date; effective at market open on the first trading day following the third Friday (trades at the third-Friday close).",
      "reference_date": "2026-11-30",
-     "trading_days_to_reference": -1,
-     "trading_days_to_trade": 13
+     "trading_days_to_reference": -2,
+     "trading_days_to_trade": 12
     },
     {
      "announcement_date": "2027-03-12",
@@ -2497,8 +2511,8 @@
      "kind": "quarterly_rebalance",
      "notes": "Quarterly rebalance: company-level constraints (24%/20%, 4.5%/48%/40%); announced after the close on the sixth trading day prior to the effective date; effective at market open on the first trading day following the third Friday (trades at the third-Friday close).",
      "reference_date": "2027-02-26",
-     "trading_days_to_reference": 59,
-     "trading_days_to_trade": 74
+     "trading_days_to_reference": 58,
+     "trading_days_to_trade": 73
     },
     {
      "announcement_date": "2027-06-10",
@@ -2507,18 +2521,18 @@
      "kind": "quarterly_rebalance",
      "notes": "Quarterly rebalance: company-level constraints (24%/20%, 4.5%/48%/40%); announced after the close on the sixth trading day prior to the effective date; effective at market open on the first trading day following the third Friday (trades at the third-Friday close).",
      "reference_date": "2027-05-28",
-     "trading_days_to_reference": 123,
-     "trading_days_to_trade": 136
+     "trading_days_to_reference": 122,
+     "trading_days_to_trade": 135
     }
    ],
-   "prev_as_of": "2026-11-24",
+   "prev_as_of": "2026-11-25",
    "source": "invesco-dng-api",
    "warnings": [
-    "snapshot as of 2026-11-25 is 2 trading day(s) older than the last completed session 2026-11-30"
+    "decomposition spans 3 sessions (2026-11-25 -> 2026-12-01): the drift/trade split and the active-trade flags cover the whole gap, not one day"
    ]
   },
   "SOXX": {
-   "as_of": "2026-11-27",
+   "as_of": "2026-12-01",
    "caps": {
     "binding_constraints": [
      "SOXX 8% single-name cap: AMD, AVGO",
@@ -2534,7 +2548,7 @@
        "AMD",
        "AVGO"
       ],
-      "value": 0.0913081537110399
+      "value": 0.09185199611066663
      },
      {
       "description": "constituent outside the initial top-5 above the 4% cap",
@@ -2542,149 +2556,149 @@
       "rule": "soxx_outside_top5_cap_4",
       "tickers": [
        "TXN",
-       "QCOM",
        "ADI",
-       "MPWR",
+       "QCOM",
        "NXPI",
+       "MPWR",
        "KLAC"
       ],
-      "value": 0.054704161799093404
+      "value": 0.052711633812656304
      }
     ],
     "event_type": "quarterly_rebalance",
     "feasible": true,
     "forced_buyers": [
      [
-      "NVDA",
-      0.008769044585960326
+      "MU",
+      0.008093475233352881
      ],
      [
-      "MU",
-      0.008678096671363586
+      "NVDA",
+      0.007526665969621857
      ],
      [
       "INTC",
-      0.008246668253544795
+      0.007410827555719299
      ],
      [
       "AMAT",
-      0.004436347573151679
+      0.003997934936889387
      ],
      [
       "MRVL",
-      0.004269361405384593
+      0.0038504038679843464
      ],
      [
       "LRCX",
-      0.004109543686381313
+      0.0036436722568988986
      ],
      [
       "TER",
-      0.0030763829918272617
+      0.0028298930361804267
      ],
      [
       "MCHP",
-      0.0028639946174073283
+      0.0025196733598605477
      ],
      [
       "ALAB",
-      0.0026145899739914193
+      0.002359696531981429
      ],
      [
       "ON",
-      0.0022894344141345738
+      0.002053488684481776
      ],
      [
       "ENTG",
-      0.001837165872557299
+      0.0017285045625475906
      ],
      [
       "CRDO",
-      0.0017390451667600292
+      0.0014495409945035533
      ],
      [
       "MTSI",
-      0.0013258053245934036
-     ],
-     [
-      "TSEM",
-      0.001212816978790934
+      0.0012420873620688187
      ],
      [
       "CBRS",
-      0.0008124301012760486
+      0.0012195380597331707
+     ],
+     [
+      "TSEM",
+      0.0011427000982964855
      ],
      [
       "TSM",
-      0.0002928300377727372
+      0.0004875709550049498
      ],
      [
       "SKHY",
-      0.00024981117517778803
+      0.0004357421166165977
      ],
      [
       "ASML",
-      0.00013447992776128778
+      0.00021029688444169567
      ],
      [
       "ASX",
-      7.910434486923211e-05
+      0.00013868473875453848
      ],
      [
       "UMC",
-      4.6790314090828546e-05
+      7.915424573238204e-05
      ],
      [
       "STM",
-      4.029525384970003e-05
+      6.644341526020753e-05
      ],
      [
       "ARM",
-      3.7031733152924524e-05
+      6.027014683818513e-05
      ]
     ],
     "forced_sellers": [
      [
       "TXN",
-      -0.014704161799093403
-     ],
-     [
-      "QCOM",
-      -0.013250967019734973
+      -0.012711633812656303
      ],
      [
       "AMD",
-      -0.011308153711039895
+      -0.011851996110666632
      ],
      [
       "ADI",
-      -0.008385166246056903
+      -0.0075279408036557985
+     ],
+     [
+      "QCOM",
+      -0.006672791985407357
      ],
      [
       "AVGO",
-      -0.005419866664527498
-     ],
-     [
-      "MPWR",
-      -0.0019915493543820814
+      -0.0060707051001082785
      ],
      [
       "NXPI",
-      -0.0014445596379568937
+      -0.003578683402620089
+     ],
+     [
+      "MPWR",
+      -0.0035676102133709933
      ],
      [
       "KLAC",
-      -0.0006566459710074732
+      -0.0005649035842835021
      ]
     ],
     "metrics": {
-     "adr_sum": 0.09911965721332551,
-     "max_weight": 0.0913081537110399,
+     "adr_sum": 0.09852183749735145,
+     "max_weight": 0.09185199611066663,
      "n_constituents": 30.0,
      "names_over_4_outside_top5": 6.0,
      "names_over_8": 2.0,
-     "top5_sum": 0.37900785747740656,
-     "turnover": 0.05716107040379911
+     "top5_sum": 0.3803844336360523,
+     "turnover": 0.05254626501276899
     },
     "notes": [],
     "special_rebalance": null,
@@ -2693,283 +2707,283 @@
      "max_weight": 0.08,
      "names_over_4_outside_top5": 0.0,
      "names_over_8": 0.0,
-     "top5_sum": 0.3879736466127079
+     "top5_sum": 0.3854927011839714
     }
    },
    "decomposition": {
-    "curr_as_of": "2026-11-27",
+    "curr_as_of": "2026-12-01",
     "mode": "shares_and_prices",
-    "n_changes": 35,
+    "n_changes": 34,
     "n_notable": 3,
     "notable": [
      {
       "asset_class": "equity",
       "classification": "active_trade",
-      "drift": -0.00027100906052506674,
+      "drift": -0.0004443838244669804,
       "name": "NXP SEMICONDUCTORS NV",
-      "price_return": 0.04210569641093187,
-      "rel_share_change": -0.09179509428461052,
-      "shares_curr": 6033002.0,
-      "shares_prev": 6159772.0,
+      "price_return": 0.06745922034835483,
+      "rel_share_change": 0.06996253340977754,
+      "shares_curr": 6170773.0,
+      "shares_prev": 6033002.0,
       "ticker": "NXPI",
-      "total_change": -0.004437734371365944,
-      "trade": -0.004166725310840877,
-      "w_curr": 0.04129507973903386,
-      "w_prev": 0.045732814110399804
+      "total_change": 0.0022350804303398267,
+      "trade": 0.002679464254806807,
+      "w_curr": 0.04353016016937369,
+      "w_prev": 0.04129507973903386
+     },
+     {
+      "asset_class": "equity",
+      "classification": "active_trade",
+      "drift": 0.0009449491343357661,
+      "name": "CEREBRAS SYSTEMS INC CLASS A",
+      "price_return": 0.23907045840407481,
+      "rel_share_change": 0.46937715850693795,
+      "shares_curr": 3513647.0,
+      "shares_prev": 2501424.0,
+      "ticker": "CBRS",
+      "total_change": 0.004335880409126851,
+      "trade": 0.0033909312747910847,
+      "w_curr": 0.010708835833453114,
+      "w_prev": 0.006372955424326263
      },
      {
       "asset_class": "cash",
-      "classification": "exit",
-      "drift": 2.2270540642507493e-07,
-      "name": "ETD USD BALANCE WITH R97871",
-      "price_return": 0.0,
-      "rel_share_change": null,
-      "shares_curr": null,
-      "shares_prev": -158120.0,
-      "ticker": "ETD_USD",
-      "total_change": 4.8318708253248894e-06,
-      "trade": 4.6091654188998145e-06,
-      "w_curr": 0.0,
-      "w_prev": -4.8318708253248894e-06
-     },
-     {
-      "asset_class": "cash",
-      "classification": "exit",
-      "drift": -2.2849077513477378e-05,
+      "classification": "entry",
+      "drift": 0.0,
       "name": "BLK CSH FND TREASURY SL AGENCY",
-      "price_return": 0.0,
+      "price_return": null,
       "rel_share_change": null,
-      "shares_curr": null,
-      "shares_prev": 16222759.0,
+      "shares_curr": 134156604.0,
+      "shares_prev": null,
       "ticker": "XTSLA",
-      "total_change": -0.0004957391596153351,
-      "trade": -0.0004728900821018577,
-      "w_curr": 0.0,
-      "w_prev": 0.0004957391596153351
+      "total_change": 0.003501586901531639,
+      "trade": 0.003501586901531639,
+      "w_curr": 0.003501586901531639,
+      "w_prev": 0.0
      }
     ],
-    "prev_as_of": "2026-11-25",
-    "scale_factor": 1.0784126870965607,
+    "prev_as_of": "2026-11-27",
+    "scale_factor": 0.9559551802398607,
     "summary": {
      "active_trade_tickers": [
+      "CBRS",
       "NXPI"
      ],
      "classification_counts": {
-      "active_trade": 4,
+      "active_trade": 5,
       "corporate_action_suspect": 0,
-      "entry": 0,
-      "exit": 2,
-      "flow_only": 29
+      "entry": 1,
+      "exit": 0,
+      "flow_only": 28
      },
      "classification_counts_equity": {
-      "active_trade": 1,
+      "active_trade": 2,
       "corporate_action_suspect": 0,
       "entry": 0,
       "exit": 0,
-      "flow_only": 29
+      "flow_only": 28
      },
-     "entries": [],
-     "exits": [
-      "ETD_USD",
+     "entries": [
       "XTSLA"
      ],
+     "exits": [],
      "fund_flow": {
-      "flow_pct_from_scale_factor": 0.07841268709656068,
-      "flow_pct_from_shares_outstanding": -0.020494158207239987,
-      "flow_shares": -5350000.0,
-      "implied_flow_usd_from_scale_factor": 2689991127.866195,
-      "scale_factor": 1.0784126870965607,
-      "shares_outstanding_curr": 255700000.0,
-      "shares_outstanding_prev": 261050000.0
+      "flow_pct_from_scale_factor": -0.0440448197601393,
+      "flow_pct_from_shares_outstanding": 0.06120453656628855,
+      "flow_shares": 15650000.0,
+      "implied_flow_usd_from_scale_factor": -1758031646.780877,
+      "scale_factor": 0.9559551802398607,
+      "shares_outstanding_curr": 271350000.0,
+      "shares_outstanding_prev": 255700000.0
      },
-     "gross_drift": 0.006731974717874395,
-     "gross_total_change": 0.011299864931681822,
-     "gross_trade": 0.004647677752671713,
+     "gross_drift": 0.014459818915919714,
+     "gross_total_change": 0.021317933108359576,
+     "gross_trade": 0.00963760463550271,
      "largest_drift_down": {
-      "name": "NVIDIA",
-      "ticker": "NVDA",
-      "value": -0.002752989800733241
+      "name": "QUALCOMM",
+      "ticker": "QCOM",
+      "value": -0.006246849517037106
      },
      "largest_drift_up": {
       "name": "MICRON TECHNOLOGY",
       "ticker": "MU",
-      "value": 0.0017515089249654364
+      "value": 0.0032642000383089204
      },
      "largest_trade_down": {
-      "name": "NXP SEMICONDUCTORS NV",
-      "ticker": "NXPI",
-      "value": -0.004166725310840877
-     },
-     "largest_trade_up": {
       "name": "BROADCOM INC",
       "ticker": "AVGO",
-      "value": 1.4443590238638615e-05
+      "value": -0.00035482680495256547
      },
-     "n_active_trades": 1,
-     "n_changes": 35,
+     "largest_trade_up": {
+      "name": "CEREBRAS SYSTEMS INC CLASS A",
+      "ticker": "CBRS",
+      "value": 0.0033909312747910847
+     },
+     "n_active_trades": 2,
+     "n_changes": 34,
      "n_corporate_action_suspects": 0,
-     "n_curr": 33,
-     "n_entries": 0,
+     "n_curr": 34,
+     "n_entries": 1,
      "n_equities": 30,
-     "n_exits": 2,
-     "n_prev": 35,
-     "portfolio_return": 0.04831794613225959,
-     "scale_factor": 1.0784126870965607,
-     "sum_drift": 2.8862647677690284e-17,
-     "sum_trade": 6.976163353586418e-17,
-     "total_market_value_curr": 36989776652.159996,
-     "total_market_value_prev": 32724384760.3
+     "n_exits": 0,
+     "n_prev": 33,
+     "portfolio_return": 0.07907130186082156,
+     "scale_factor": 0.9559551802398607,
+     "sum_drift": -1.1284935252974318e-16,
+     "sum_trade": -3.333921680392926e-18,
+     "total_market_value_curr": 38313087115.25,
+     "total_market_value_prev": 36989776652.159996
     },
     "top_changes": [
      {
       "asset_class": "equity",
       "classification": "active_trade",
-      "drift": -0.00027100906052506674,
+      "drift": 0.0009449491343357661,
+      "name": "CEREBRAS SYSTEMS INC CLASS A",
+      "price_return": 0.23907045840407481,
+      "rel_share_change": 0.46937715850693795,
+      "shares_curr": 3513647.0,
+      "shares_prev": 2501424.0,
+      "ticker": "CBRS",
+      "total_change": 0.004335880409126851,
+      "trade": 0.0033909312747910847,
+      "w_curr": 0.010708835833453114,
+      "w_prev": 0.006372955424326263
+     },
+     {
+      "asset_class": "equity",
+      "classification": "active_trade",
+      "drift": -0.0004443838244669804,
       "name": "NXP SEMICONDUCTORS NV",
-      "price_return": 0.04210569641093187,
-      "rel_share_change": -0.09179509428461052,
-      "shares_curr": 6033002.0,
-      "shares_prev": 6159772.0,
+      "price_return": 0.06745922034835483,
+      "rel_share_change": 0.06996253340977754,
+      "shares_curr": 6170773.0,
+      "shares_prev": 6033002.0,
       "ticker": "NXPI",
-      "total_change": -0.004437734371365944,
-      "trade": -0.004166725310840877,
-      "w_curr": 0.04129507973903386,
-      "w_prev": 0.045732814110399804
+      "total_change": 0.0022350804303398267,
+      "trade": 0.002679464254806807,
+      "w_curr": 0.04353016016937369,
+      "w_prev": 0.04129507973903386
      },
      {
       "asset_class": "equity",
       "classification": "flow_only",
-      "drift": -0.002752989800733241,
-      "name": "NVIDIA",
-      "price_return": 0.007970529135967741,
-      "rel_share_change": 6.130922265423777e-06,
-      "shares_curr": 16907571.0,
-      "shares_prev": 15678105.0,
-      "ticker": "NVDA",
-      "total_change": -0.0027418317896288485,
-      "trade": 1.1158011104392407e-05,
-      "w_curr": 0.068787124175334,
-      "w_prev": 0.07152895596496285
-     },
-     {
-      "asset_class": "equity",
-      "classification": "flow_only",
-      "drift": 0.0017515089249654364,
-      "name": "MICRON TECHNOLOGY",
-      "price_return": 0.07600831600831603,
-      "rel_share_change": 2.8420324548639186e-05,
-      "shares_curr": 3892157.0,
-      "shares_prev": 3609051.0,
-      "ticker": "MU",
-      "total_change": 0.0017640682439030858,
-      "trade": 1.2559318937649389e-05,
-      "w_curr": 0.06807370033154718,
-      "w_prev": 0.0663096320876441
-     },
-     {
-      "asset_class": "equity",
-      "classification": "flow_only",
-      "drift": -0.0008328655209473707,
+      "drift": 0.0012179162858995535,
       "name": "BROADCOM INC",
-      "price_return": 0.03815728245695649,
-      "rel_share_change": 1.3622913578092977e-05,
-      "shares_curr": 10079611.0,
-      "shares_prev": 9346583.0,
+      "price_return": 0.09451239034385628,
+      "rel_share_change": -2.5151400576461924e-05,
+      "shares_curr": 9635414.0,
+      "shares_prev": 10079611.0,
       "ticker": "AVGO",
-      "total_change": -0.000818421930708732,
-      "trade": 1.4443590238638615e-05,
-      "w_curr": 0.08511177910981409,
-      "w_prev": 0.08593020104052282
+      "total_change": 0.000863089480946988,
+      "trade": -0.00035482680495256547,
+      "w_curr": 0.08597486859076107,
+      "w_prev": 0.08511177910981409
      },
      {
       "asset_class": "equity",
       "classification": "flow_only",
-      "drift": 0.0007823911378236834,
-      "name": "MARVELL TECHNOLOGY",
-      "price_return": 0.0733979989307263,
-      "rel_share_change": -1.4398395155823529e-05,
-      "shares_curr": 8814538.0,
-      "shares_prev": 8173740.0,
-      "ticker": "MRVL",
-      "total_change": 0.0007871361795975945,
-      "trade": 4.745041773911163e-06,
-      "w_curr": 0.033490204122323654,
-      "w_prev": 0.03270306794272606
+      "drift": 0.0032642000383089204,
+      "name": "MICRON TECHNOLOGY",
+      "price_return": 0.13081381868768838,
+      "rel_share_change": 0.00032099999157475523,
+      "shares_curr": 3721922.0,
+      "shares_prev": 3892157.0,
+      "ticker": "MU",
+      "total_change": 0.0029955843901267737,
+      "trade": -0.00026861564818214667,
+      "w_curr": 0.07106928472167395,
+      "w_prev": 0.06807370033154718
      },
      {
       "asset_class": "equity",
       "classification": "flow_only",
-      "drift": 0.0007281870537421409,
+      "drift": -0.002422718151480638,
+      "name": "NVIDIA",
+      "price_return": 0.04106585155159803,
+      "rel_share_change": -1.8194945562655107e-05,
+      "shares_curr": 16162586.0,
+      "shares_prev": 16907571.0,
+      "ticker": "NVDA",
+      "total_change": -0.002695025123047104,
+      "trade": -0.0002723069715664661,
+      "w_curr": 0.0660920990522869,
+      "w_prev": 0.068787124175334
+     },
+     {
+      "asset_class": "equity",
+      "classification": "flow_only",
+      "drift": 0.0011103668160247493,
+      "name": "ADVANCED MICRO DEVICES",
+      "price_return": 0.09224101380317506,
+      "rel_share_change": 0.0004003722697758505,
+      "shares_curr": 7580796.0,
+      "shares_prev": 7926901.0,
+      "ticker": "AMD",
+      "total_change": 0.0007708937352240985,
+      "trade": -0.00033947308080065075,
+      "w_curr": 0.09174972235011615,
+      "w_prev": 0.09097882861489205
+     },
+     {
+      "asset_class": "equity",
+      "classification": "flow_only",
+      "drift": -0.006246849517037106,
       "name": "QUALCOMM",
-      "price_return": 0.06290762480730483,
-      "rel_share_change": -5.205740001734682e-06,
-      "shares_curr": 10947939.0,
-      "shares_prev": 10151954.0,
+      "price_return": -0.047972332236291715,
+      "rel_share_change": 0.0,
+      "shares_curr": 10465739.0,
+      "shares_prev": 10947939.0,
       "ticker": "QCOM",
-      "total_change": 0.0007361923620642363,
-      "trade": 8.00530832209545e-06,
-      "w_curr": 0.05305890443692077,
-      "w_prev": 0.05232271207485653
+      "total_change": -0.006438080858884629,
+      "trade": -0.00019123134184752255,
+      "w_curr": 0.04662082357803614,
+      "w_prev": 0.05305890443692077
      },
      {
       "asset_class": "equity",
       "classification": "flow_only",
-      "drift": 0.0007240529078062496,
-      "name": "ASTERA LABS",
-      "price_return": 0.08668698119155205,
-      "rel_share_change": -7.39798446480755e-06,
-      "shares_curr": 3667800.0,
-      "shares_prev": 3401135.0,
-      "ticker": "ALAB",
-      "total_change": 0.0007271023648846367,
-      "trade": 3.0494570783870523e-06,
-      "w_curr": 0.02050966025380689,
-      "w_prev": 0.019782557888922254
+      "drift": -0.0016373848624005177,
+      "name": "TEXAS INSTRUMENT",
+      "price_return": 0.046656022707113554,
+      "rel_share_change": -1.0545300365705224e-05,
+      "shares_curr": 6838294.0,
+      "shares_prev": 7153438.0,
+      "ticker": "TXN",
+      "total_change": -0.0018539165344699515,
+      "trade": -0.0002165316720694338,
+      "w_curr": 0.052652941380885034,
+      "w_prev": 0.054506857915354985
      },
      {
       "asset_class": "equity",
       "classification": "flow_only",
-      "drift": 0.0007010957438458726,
-      "name": "SK HYNIX AMERICAN DEPOSITARY SHARE",
-      "price_return": 0.07522044268490191,
-      "rel_share_change": 1.3216305854157895e-06,
-      "shares_curr": 8674899.0,
-      "shares_prev": 8044126.0,
-      "ticker": "SKHY",
-      "total_change": 0.0007055069926050275,
-      "trade": 4.41124875915494e-06,
-      "w_curr": 0.028025322787113,
-      "w_prev": 0.027319815794507974
+      "drift": 0.0018612295954151467,
+      "name": "MONOLITHIC POWER SYSTEMS",
+      "price_return": 0.12707308975352172,
+      "rel_share_change": -8.508521000716307e-05,
+      "shares_curr": 1169439.0,
+      "shares_prev": 1223424.0,
+      "ticker": "MPWR",
+      "total_change": 0.0016790027058891654,
+      "trade": -0.00018222688952598126,
+      "w_curr": 0.04351909930970647,
+      "w_prev": 0.0418400966038173
      },
      {
       "asset_class": "equity",
       "classification": "flow_only",
-      "drift": -0.0005150775513958969,
-      "name": "TAIWAN SEMICONDUCTOR MANUFACTURING",
-      "price_return": 0.032131798796518174,
-      "rel_share_change": 5.135490689545108e-05,
-      "shares_curr": 3439088.0,
-      "shares_prev": 3188864.0,
-      "ticker": "TSM",
-      "total_change": -0.0005082633392983205,
-      "trade": 6.814212097576433e-06,
-      "w_curr": 0.032851437989124516,
-      "w_prev": 0.033359701328422836
-     },
-     {
-      "asset_class": "equity",
-      "classification": "flow_only",
-      "drift": -0.0004577758121294198,
-      "name": "ASML HOLDING ADR REPRESENTING",
-      "price_return": 0.017450962335390008,
-      "rel_share_change": -0.00033081970148152173,
-      "shares_curr": 420914.0,
-      "shares_prev": 390438.0,
-      "ticker": "ASML",
-      "total_change": -0.00046041292954734567,
-      "trade": -2.637117417925855e-06,
-      "w_curr": 0.01508676856115628,
-      "w_prev": 0.015547181490703625
+      "drift": -0.0005382875546902574,
+      "name": "ANALOG DEVICES",
+      "price_return": 0.06702312138728317,
+      "rel_share_change": -5.475836843771287e-05,
+      "shares_curr": 4926771.0,
+      "shares_prev": 5154050.0,
+      "ticker": "ADI",
+      "total_change": -0.0007356331388133977,
+      "trade": -0.0001973455841231403,
+      "w_curr": 0.0474750202200753,
+      "w_prev": 0.048210653358888696
      }
     ]
    },
@@ -2978,220 +2992,220 @@
      "is_adr": false,
      "name": "ADVANCED MICRO DEVICES",
      "ticker": "AMD",
-     "weight_eq": 0.09130815371103988,
-     "weight_fund": 0.091
+     "weight_eq": 0.09185199611066663,
+     "weight_fund": 0.09179999999999999
     },
     {
      "is_adr": false,
      "name": "BROADCOM INC",
      "ticker": "AVGO",
-     "weight_eq": 0.08541986666452749,
-     "weight_fund": 0.0851
-    },
-    {
-     "is_adr": false,
-     "name": "NVIDIA",
-     "ticker": "NVDA",
-     "weight_eq": 0.06903611975625827,
-     "weight_fund": 0.0688
+     "weight_eq": 0.08607070510010828,
+     "weight_fund": 0.086
     },
     {
      "is_adr": false,
      "name": "MICRON TECHNOLOGY",
      "ticker": "MU",
-     "weight_eq": 0.06832011346137237,
-     "weight_fund": 0.0681
+     "weight_eq": 0.07114850592062628,
+     "weight_fund": 0.0711
+    },
+    {
+     "is_adr": false,
+     "name": "NVIDIA",
+     "ticker": "NVDA",
+     "weight_eq": 0.06616577216365566,
+     "weight_fund": 0.0661
     },
     {
      "is_adr": false,
      "name": "INTEL CORPORATION",
      "ticker": "INTC",
-     "weight_eq": 0.0649236038842085,
-     "weight_fund": 0.0647
+     "weight_eq": 0.06514745434099542,
+     "weight_fund": 0.06509999999999999
     },
     {
      "is_adr": false,
      "name": "TEXAS INSTRUMENT",
      "ticker": "TXN",
-     "weight_eq": 0.0547041617990934,
-     "weight_fund": 0.0545
-    },
-    {
-     "is_adr": false,
-     "name": "QUALCOMM",
-     "ticker": "QCOM",
-     "weight_eq": 0.05325096701973497,
-     "weight_fund": 0.053099999999999994
+     "weight_eq": 0.052711633812656304,
+     "weight_fund": 0.0527
     },
     {
      "is_adr": false,
      "name": "ANALOG DEVICES",
      "ticker": "ADI",
-     "weight_eq": 0.0483851662460569,
-     "weight_fund": 0.0482
+     "weight_eq": 0.0475279408036558,
+     "weight_fund": 0.0475
     },
     {
      "is_adr": false,
-     "name": "MONOLITHIC POWER SYSTEMS",
-     "ticker": "MPWR",
-     "weight_eq": 0.041991549354382075,
-     "weight_fund": 0.0418
+     "name": "QUALCOMM",
+     "ticker": "QCOM",
+     "weight_eq": 0.04667279198540736,
+     "weight_fund": 0.0466
     },
     {
      "is_adr": false,
      "name": "NXP SEMICONDUCTORS NV",
      "ticker": "NXPI",
-     "weight_eq": 0.04144455963795689,
-     "weight_fund": 0.041299999999999996
+     "weight_eq": 0.04357868340262009,
+     "weight_fund": 0.0435
+    },
+    {
+     "is_adr": false,
+     "name": "MONOLITHIC POWER SYSTEMS",
+     "ticker": "MPWR",
+     "weight_eq": 0.043567610213370994,
+     "weight_fund": 0.0435
     },
     {
      "is_adr": false,
      "name": "KLA",
      "ticker": "KLAC",
-     "weight_eq": 0.04065664597100747,
+     "weight_eq": 0.0405649035842835,
      "weight_fund": 0.0405
     },
     {
      "is_adr": false,
      "name": "APPLIED MATERIAL",
      "ticker": "AMAT",
-     "weight_eq": 0.035563652426848315,
-     "weight_fund": 0.0354
+     "weight_eq": 0.035145236048336616,
+     "weight_fund": 0.0351
     },
     {
      "is_adr": false,
      "name": "MARVELL TECHNOLOGY",
      "ticker": "MRVL",
-     "weight_eq": 0.03361143193829478,
-     "weight_fund": 0.0335
+     "weight_eq": 0.033848312931032104,
+     "weight_fund": 0.0338
     },
     {
      "is_adr": true,
      "name": "TAIWAN SEMICONDUCTOR MANUFACTURING",
      "ticker": "TSM",
-     "weight_eq": 0.03297035359992182,
-     "weight_fund": 0.0329
+     "weight_eq": 0.03249736501322107,
+     "weight_fund": 0.0325
     },
     {
      "is_adr": false,
      "name": "LAM RESEARCH",
      "ticker": "LRCX",
-     "weight_eq": 0.032353233843835635,
-     "weight_fund": 0.0322
+     "weight_eq": 0.03203096687989706,
+     "weight_fund": 0.032
     },
     {
      "is_adr": true,
      "name": "SK HYNIX AMERICAN DEPOSITARY SHARE",
      "ticker": "SKHY",
-     "weight_eq": 0.028126768829691846,
-     "weight_fund": 0.027999999999999997
+     "weight_eq": 0.02904289205491973,
+     "weight_fund": 0.028999999999999998
     },
     {
      "is_adr": false,
      "name": "TERADYNE",
      "ticker": "TER",
-     "weight_eq": 0.024219462286682446,
-     "weight_fund": 0.0241
+     "weight_eq": 0.024877157912301644,
+     "weight_fund": 0.0248
     },
     {
      "is_adr": false,
      "name": "MICROCHIP TECHNOLOGY INC",
      "ticker": "MCHP",
-     "weight_eq": 0.022547390818968963,
-     "weight_fund": 0.0225
+     "weight_eq": 0.022150064069302915,
+     "weight_fund": 0.022099999999999998
     },
     {
      "is_adr": false,
      "name": "ASTERA LABS",
      "ticker": "ALAB",
-     "weight_eq": 0.020583901106738016,
-     "weight_fund": 0.020499999999999997
+     "weight_eq": 0.020743732183759446,
+     "weight_fund": 0.0207
     },
     {
      "is_adr": false,
      "name": "ON SEMICONDUCTOR CORP",
      "ticker": "ON",
-     "weight_eq": 0.01802404661522022,
+     "weight_eq": 0.01805190571581756,
      "weight_fund": 0.018000000000000002
-    },
-    {
-     "is_adr": true,
-     "name": "ASML HOLDING ADR REPRESENTING",
-     "ticker": "ASML",
-     "weight_eq": 0.015141379634772032,
-     "weight_fund": 0.0151
     },
     {
      "is_adr": false,
      "name": "ENTEGRIS INC",
      "ticker": "ENTG",
-     "weight_eq": 0.014463468847340429,
-     "weight_fund": 0.0144
+     "weight_eq": 0.01519501988409739,
+     "weight_fund": 0.0152
+    },
+    {
+     "is_adr": true,
+     "name": "ASML HOLDING ADR REPRESENTING",
+     "ticker": "ASML",
+     "weight_eq": 0.014016615519633539,
+     "weight_fund": 0.013999999999999999
     },
     {
      "is_adr": false,
      "name": "CREDO TECHNOLOGY GROUP HOLDING LTD",
      "ticker": "CRDO",
-     "weight_eq": 0.0136909932680927,
-     "weight_fund": 0.013600000000000001
+     "weight_eq": 0.012742693720074772,
+     "weight_fund": 0.0127
     },
     {
      "is_adr": false,
      "name": "MACOM TECHNOLOGY SOLUTIONS",
      "ticker": "MTSI",
-     "weight_eq": 0.010437677019986498,
-     "weight_fund": 0.0104
-    },
-    {
-     "is_adr": false,
-     "name": "TOWER SEMICONDUCTOR",
-     "ticker": "TSEM",
-     "weight_eq": 0.009548152865397364,
-     "weight_fund": 0.0095
-    },
-    {
-     "is_adr": true,
-     "name": "ASE TECHNOLOGY HOLDING ADR REPRESE",
-     "ticker": "ASX",
-     "weight_eq": 0.008906525578680153,
-     "weight_fund": 0.0089
+     "weight_eq": 0.01091900048941996,
+     "weight_fund": 0.0109
     },
     {
      "is_adr": false,
      "name": "CEREBRAS SYSTEMS INC CLASS A",
      "ticker": "CBRS",
-     "weight_eq": 0.006396024243630873,
-     "weight_fund": 0.0064
+     "weight_eq": 0.010720773013029806,
+     "weight_fund": 0.010700000000000001
+    },
+    {
+     "is_adr": false,
+     "name": "TOWER SEMICONDUCTOR",
+     "ticker": "TSEM",
+     "weight_eq": 0.01004530221753295,
+     "weight_fund": 0.01
+    },
+    {
+     "is_adr": true,
+     "name": "ASE TECHNOLOGY HOLDING ADR REPRESE",
+     "ticker": "ASX",
+     "weight_eq": 0.009243554257705257,
+     "weight_fund": 0.0092
     },
     {
      "is_adr": true,
      "name": "UNITED MICRO ELECTRONICS ADR REP",
      "ticker": "UMC",
-     "weight_eq": 0.005268220474783702,
-     "weight_fund": 0.0052
+     "weight_eq": 0.005275753999508216,
+     "weight_fund": 0.0053
     },
     {
      "is_adr": true,
      "name": "STMICROELECTRONICS ADR",
      "ticker": "STM",
-     "weight_eq": 0.004536927898272209,
-     "weight_fund": 0.0045000000000000005
+     "weight_eq": 0.004428557313086915,
+     "weight_fund": 0.0044
     },
     {
      "is_adr": true,
      "name": "ARM HOLDINGS AMERICAN DEPOSITARY S",
      "ticker": "ARM",
-     "weight_eq": 0.004169481197203728,
-     "weight_fund": 0.0042
+     "weight_eq": 0.004017099339276721,
+     "weight_fund": 0.004
     }
    ],
    "equity_count": 30,
    "etf": "SOXX",
    "fund": {
     "nav": null,
-    "prev_shares_outstanding": 261050000.0,
-    "shares_outstanding": 255700000.0,
-    "total_net_assets": 36989560737.95999
+    "prev_shares_outstanding": 255700000.0,
+    "shares_outstanding": 271350000.0,
+    "total_net_assets": 38312633297.19
    },
    "index_id": "SOXX",
    "next_events": [
@@ -3202,8 +3216,8 @@
      "kind": "quarterly_rebalance",
      "notes": "Quarterly re-capping, no constituent changes; input data as of the last trading day of the preceding month; announced after the close of the first Friday of the rebalance month.",
      "reference_date": "2026-11-30",
-     "trading_days_to_reference": -1,
-     "trading_days_to_trade": 13
+     "trading_days_to_reference": -2,
+     "trading_days_to_trade": 12
     },
     {
      "announcement_date": "2027-03-05",
@@ -3212,8 +3226,8 @@
      "kind": "quarterly_rebalance",
      "notes": "Quarterly re-capping, no constituent changes; input data as of the last trading day of the preceding month; announced after the close of the first Friday of the rebalance month.",
      "reference_date": "2027-02-26",
-     "trading_days_to_reference": 59,
-     "trading_days_to_trade": 74
+     "trading_days_to_reference": 58,
+     "trading_days_to_trade": 73
     },
     {
      "announcement_date": "2027-06-04",
@@ -3222,21 +3236,19 @@
      "kind": "quarterly_rebalance",
      "notes": "Quarterly re-capping, no constituent changes; input data as of the last trading day of the preceding month; announced after the close of the first Friday of the rebalance month.",
      "reference_date": "2027-05-28",
-     "trading_days_to_reference": 123,
-     "trading_days_to_trade": 136
+     "trading_days_to_reference": 122,
+     "trading_days_to_trade": 135
     }
    ],
-   "prev_as_of": "2026-11-25",
+   "prev_as_of": "2026-11-27",
    "source": "blackrock-fund-document-csv",
    "warnings": [
-    "snapshot as of 2026-11-27 is 1 trading day(s) older than the last completed session 2026-11-30",
     "ADR flag inferred from listing location for: TSM",
     "ADR flag overridden to False by configuration for: TSEM",
-    "decomposition: XTSLA: exited; previous price used for its counterfactual value",
-    "decomposition: ETD_USD: exited; previous price used for its counterfactual value"
+    "decomposition spans 2 sessions (2026-11-27 -> 2026-12-01): the drift/trade split and the active-trade flags cover the whole gap, not one day"
    ]
   }
  },
- "generated_utc": "2026-12-01T04:39:19Z",
- "today": "2026-12-01"
+ "generated_utc": "2026-12-02T12:25:24Z",
+ "today": "2026-12-02"
 }
